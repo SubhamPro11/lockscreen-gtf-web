@@ -20,3 +20,5 @@ node_modules/
 # Local MCP config
 .mcp.json
 
+
+reference/

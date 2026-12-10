@@ -22,14 +22,18 @@
   <meta
     content="Native Windows 11 lock screen &amp; live wallpaper app, plus a new experimental Linux Alpha build. Free, open source, MIT licensed."
     property="og:description" />
-  <meta content="https://lockscreen-gtf-web.morbius.workers.dev/assets/overhead-desk-workstation.jpg"
+  <meta content="https://lockscreen-gtf-web.morbius.workers.dev/assets/og-card.png"
     property="og:image" />
+  <meta content="LockscreenGif — Animated lock screens and live wallpapers for Windows 11 and Linux Alpha"
+    property="og:image:alt" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="LockscreenGif — Animated lock screens &amp; live wallpapers" />
   <meta name="twitter:description"
     content="Native Windows 11 lock screen &amp; live wallpaper app, plus a new experimental Linux Alpha build." />
   <meta name="twitter:image"
-    content="https://lockscreen-gtf-web.morbius.workers.dev/assets/overhead-desk-workstation.jpg" />
+    content="https://lockscreen-gtf-web.morbius.workers.dev/assets/og-card.png" />
+  <meta name="twitter:image:alt"
+    content="LockscreenGif — Animated lock screens and live wallpapers for Windows 11 and Linux Alpha" />
 
   <script type="application/ld+json">
   {
@@ -304,6 +308,7 @@
     class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-charcoal focus:text-cream focus:px-4 focus:py-2.5 focus:rounded-full focus:text-sm focus:font-medium focus:shadow-lg">
     Skip to main content
   </a>
+  <div id="copy-live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
   <!-- ==================== HEADER ==================== -->
   <header class="site-header sticky top-0 z-50 transition-colors duration-200">
@@ -386,7 +391,7 @@
         <a href="#how-it-works" class="text-charcoal hover:text-accent-orange py-2.5">How it works</a>
         <a href="#requirements" class="text-charcoal hover:text-accent-orange py-2.5">Requirements</a>
         <a href="#linux-alpha" class="text-charcoal hover:text-accent-orange py-2.5">Linux Alpha</a>
-        <a href="#troubleshooting" class="text-charcoal hover:text-accent-orange py-2.5">Troubleshooting</a>
+        <a href="#troubleshooting" class="text-charcoal hover:text-accent-orange py-2.5">FAQ</a>
         <a href="#opensource" class="text-charcoal hover:text-accent-orange py-2.5">Source</a>
         <div class="flex items-center justify-between py-2 border-t border-cream-border">
           <span class="text-sm font-sans text-charcoal/80">Appearance</span>
@@ -452,8 +457,20 @@
 
           <!-- OS Detection Banner (populated by JS) -->
           <div id="os-detection-note"
-            class="hidden mb-5 px-4 py-2.5 rounded-xl bg-cream-callout border border-cream-border font-mono text-xs text-charcoal"
-            role="status" aria-live="polite"></div>
+            class="hidden mb-5 px-4 py-3 rounded-xl bg-cream-callout border border-cream-border font-mono text-xs text-charcoal"
+            role="status" aria-live="polite">
+            <span id="os-detection-text"></span>
+            <div id="mobile-pc-actions" class="hidden mt-2.5 flex flex-wrap items-center gap-2">
+              <button type="button" id="btn-copy-page-link"
+                class="bg-charcoal text-white font-sans text-xs font-medium px-3.5 py-2 rounded-full min-h-[44px] inline-flex items-center">
+                Copy link for PC
+              </button>
+              <button type="button" id="btn-share-page-link"
+                class="hidden border border-charcoal text-charcoal font-sans text-xs font-medium px-3.5 py-2 rounded-full min-h-[44px] inline-flex items-center">
+                Share
+              </button>
+            </div>
+          </div>
 
           <!-- Download Cards Grid (Windows Primary + Linux Alpha) -->
           <div id="download-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
@@ -471,15 +488,23 @@
                 <div class="flex flex-wrap items-center gap-2.5 mb-3">
                   <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x64.msi"
                     id="hero-btn-download"
+                    aria-label="Download LockscreenGif for Windows 11 (MSI, 95.0 MiB)"
                     class="bg-charcoal hover:bg-black text-white font-sans font-medium text-sm px-5 py-2.5 rounded-full transition shadow-sm hover:shadow inline-flex items-center gap-1.5 min-h-[44px]">
                     Download MSI <span id="win-msi-size" class="font-mono text-xs opacity-80">(95.0 MiB)</span>
                   </a>
                   <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-win-x64.zip"
                     id="hero-btn-zip"
+                    aria-label="Download LockscreenGif for Windows 11 (Portable ZIP, 93.9 MiB)"
                     class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-4 py-2.5 rounded-full transition inline-flex items-center gap-1.5 min-h-[44px]">
                     ZIP <span id="win-zip-size" class="font-mono text-xs opacity-75">(93.9 MiB)</span>
                   </a>
                 </div>
+                <p class="font-sans text-[11px] text-textMuted leading-relaxed mb-2">
+                  Needs the <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0" target="_blank" rel="noopener noreferrer" class="underline text-charcoal hover:text-accent-orange">.NET 10 Desktop Runtime (x64)</a>. The installer doesn&rsquo;t include it (<code class="font-mono text-[10px]">winget install Microsoft.DotNet.DesktopRuntime.10</code>).
+                </p>
+                <p class="font-sans text-[11px] text-textMuted leading-relaxed mb-3">
+                  Windows may show an unrecognised-app warning because the app is unsigned. Check the SHA-256 below, then <a href="#faq-smartscreen" class="underline text-charcoal hover:text-accent-orange">More info &gt; Run anyway</a>.
+                </p>
               </div>
               <div class="pt-2.5 border-t border-cream-border flex items-center justify-between gap-2">
                 <div class="min-w-0">
@@ -488,7 +513,7 @@
                     class="font-mono text-[11px] text-charcoal truncate block">93a94eba8c924d67950a9998aa028374bf91fb2db843bd053c98312061aab589</code>
                 </div>
                 <button type="button"
-                  class="btn-copy-code shrink-0 text-xs font-mono text-charcoal hover:text-accent-orange px-2.5 py-1.5 rounded-full border border-cream-border min-h-[36px]"
+                  class="btn-copy-code shrink-0 text-xs font-mono text-charcoal hover:text-accent-orange px-2.5 py-1.5 rounded-full border border-cream-border min-h-[44px]"
                   data-copy-target="win-msi-sha" aria-label="Copy Windows MSI SHA-256 checksum">
                   <span class="copy-icon">copy</span>
                   <span class="check-icon hidden text-accent-orange font-medium">copied</span>
@@ -512,20 +537,26 @@
                 <div class="flex flex-wrap items-center gap-2 mb-3">
                   <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x86_64.AppImage"
                     id="hero-btn-appimage"
+                    aria-label="Download LockscreenGif for Linux Alpha (AppImage, 35.3 MiB)"
                     class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-4 py-2 rounded-full transition inline-flex items-center gap-1 min-h-[44px]">
                     AppImage <span id="linux-appimage-size" class="font-mono text-xs opacity-75">(35.3 MiB)</span>
                   </a>
                   <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-amd64.deb"
                     id="hero-btn-deb"
+                    aria-label="Download LockscreenGif for Linux Alpha (.deb, 30.7 MiB)"
                     class="border border-cream-border hover:border-charcoal text-charcoal font-mono text-xs px-3.5 py-2 rounded-full transition inline-flex items-center min-h-[44px]">
-                    .deb <span id="linux-deb-size" class="ml-1 opacity-75">(30.7M)</span>
+                    .deb <span id="linux-deb-size" class="ml-1 opacity-75">(30.7 MiB)</span>
                   </a>
                   <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-linux-x64.tar.gz"
                     id="hero-btn-targz"
+                    aria-label="Download LockscreenGif for Linux Alpha (.tar.gz, 37.7 MiB)"
                     class="border border-cream-border hover:border-charcoal text-charcoal font-mono text-xs px-3.5 py-2 rounded-full transition inline-flex items-center min-h-[44px]">
-                    .tar.gz <span id="linux-targz-size" class="ml-1 opacity-75">(37.7M)</span>
+                    .tar.gz <span id="linux-targz-size" class="ml-1 opacity-75">(37.7 MiB)</span>
                   </a>
                 </div>
+                <p class="font-sans text-[11px] text-textMuted leading-relaxed mb-3">
+                  Needs <code class="font-mono text-[10px]">mpv</code> + <code class="font-mono text-[10px]">mpvpaper</code> (Wayland) or <code class="font-mono text-[10px]">xwinwrap</code> (X11). <a href="#linux-deps" class="underline text-charcoal hover:text-accent-orange">Install instructions &rarr;</a>
+                </p>
               </div>
               <div class="pt-2.5 border-t border-cream-border flex items-center justify-between gap-2">
                 <div class="min-w-0">
@@ -535,7 +566,7 @@
                     class="font-mono text-[11px] text-charcoal truncate block">66e71a5cc6e9c82be18fbbea9d5016746ebefd3bfcfd446c16649b7b201dbb39</code>
                 </div>
                 <button type="button"
-                  class="btn-copy-code shrink-0 text-xs font-mono text-charcoal hover:text-accent-orange px-2.5 py-1.5 rounded-full border border-cream-border min-h-[36px]"
+                  class="btn-copy-code shrink-0 text-xs font-mono text-charcoal hover:text-accent-orange px-2.5 py-1.5 rounded-full border border-cream-border min-h-[44px]"
                   data-copy-target="linux-appimage-sha" aria-label="Copy Linux AppImage SHA-256 checksum">
                   <span class="copy-icon">copy</span>
                   <span class="check-icon hidden text-accent-orange font-medium">copied</span>
@@ -543,6 +574,14 @@
               </div>
             </div>
 
+          </div>
+
+          <!-- What's new in this release -->
+          <div id="whats-new-block" class="mb-4 rounded-xl border border-cream-border bg-cream-callout/40 px-4 py-3">
+            <span class="font-mono text-[11px] uppercase tracking-wider text-accent-orange font-medium block mb-1">WHAT&rsquo;S NEW IN <span id="whats-new-tag">BUILD-130</span></span>
+            <ul id="whats-new-list" class="list-disc list-inside font-sans text-xs text-textMuted space-y-1">
+              <li>Merge pull request #20 from SubhamPro11/polish-and-animations (b00641a)</li>
+            </ul>
           </div>
 
           <!-- Requirements & Release Notes Footnote -->
@@ -749,16 +788,29 @@
                   <span
                     class="font-mono text-xs uppercase tracking-wider border border-accent-orange text-accent-orange px-2.5 py-0.5 rounded-full font-medium">RECOMMENDED</span>
                 </div>
-                <p class="font-sans text-sm text-textLightMuted leading-relaxed mb-6">
+                <p class="font-sans text-sm text-textLightMuted leading-relaxed mb-5">
                   Installs the app, registers the privileged helper, adds Start Menu shortcuts and a clean uninstaller
                   in Windows Settings.
                 </p>
               </div>
-              <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x64.msi"
-                id="req-btn-msi"
-                class="bg-[#C93D1A] hover:bg-[#B03415] text-white text-sm font-sans font-medium px-6 py-3 rounded-full transition inline-block self-start shadow-sm">
-                Download MSI (x64)
-              </a>
+              <div>
+                <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x64.msi"
+                  id="req-btn-msi"
+                  aria-label="Download LockscreenGif for Windows 11 (MSI, 95.0 MiB)"
+                  class="bg-[#C93D1A] hover:bg-[#B03415] text-white text-sm font-sans font-medium px-6 py-3 rounded-full transition inline-flex items-center gap-1.5 shadow-sm min-h-[44px] mb-4">
+                  Download MSI (x64) <span id="req-msi-size" class="font-mono text-xs opacity-90">(95.0 MiB)</span>
+                </a>
+                <div class="pt-3 border-t border-charcoal-border flex items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <span class="font-mono text-[10px] uppercase tracking-wider text-textLightMuted block">MSI SHA-256</span>
+                    <code id="req-msi-sha" class="font-mono text-[11px] text-cream truncate block">93a94eba8c924d67950a9998aa028374bf91fb2db843bd053c98312061aab589</code>
+                  </div>
+                  <button type="button" class="btn-copy-code shrink-0 text-xs font-mono text-textLightMuted hover:text-cream px-3 py-1.5 rounded-full border border-charcoal-border min-h-[44px]" data-copy-target="req-msi-sha" aria-label="Copy Windows MSI SHA-256 checksum">
+                    <span class="copy-icon">copy</span>
+                    <span class="check-icon hidden text-accent-orange font-medium">copied</span>
+                  </button>
+                </div>
+              </div>
             </div>
 
             <!-- Card 2: Portable package (ZIP) -->
@@ -770,16 +822,29 @@
                     class="font-mono text-xs uppercase tracking-wider border border-[#55524A] text-textLightMuted px-2.5 py-0.5 rounded-full font-medium">NO
                     INSTALLER</span>
                 </div>
-                <p class="font-sans text-sm text-textLightMuted leading-relaxed mb-6">
+                <p class="font-sans text-sm text-textLightMuted leading-relaxed mb-5">
                   Extract anywhere and launch LockscreenGif.exe. The privileged helper asks for UAC elevation the first
                   time you run it.
                 </p>
               </div>
-              <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-win-x64.zip"
-                id="req-btn-zip"
-                class="border border-[#55524A] hover:bg-white/5 text-cream text-sm font-sans font-medium px-6 py-3 rounded-full transition inline-block self-start">
-                Portable ZIP
-              </a>
+              <div>
+                <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-win-x64.zip"
+                  id="req-btn-zip"
+                  aria-label="Download LockscreenGif for Windows 11 (Portable ZIP, 93.9 MiB)"
+                  class="border border-[#55524A] hover:bg-white/5 text-cream text-sm font-sans font-medium px-6 py-3 rounded-full transition inline-flex items-center gap-1.5 min-h-[44px] mb-4">
+                  Portable ZIP <span id="req-zip-size" class="font-mono text-xs opacity-80">(93.9 MiB)</span>
+                </a>
+                <div class="pt-3 border-t border-charcoal-border flex items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <span class="font-mono text-[10px] uppercase tracking-wider text-textLightMuted block">ZIP SHA-256</span>
+                    <code id="win-zip-sha" class="font-mono text-[11px] text-cream truncate block">c7790876a567ef8a72d6c2f06c1ad36b0cf4074981035c62b0d779c6f8971127</code>
+                  </div>
+                  <button type="button" class="btn-copy-code shrink-0 text-xs font-mono text-textLightMuted hover:text-cream px-3 py-1.5 rounded-full border border-charcoal-border min-h-[44px]" data-copy-target="win-zip-sha" aria-label="Copy Windows ZIP SHA-256 checksum">
+                    <span class="copy-icon">copy</span>
+                    <span class="check-icon hidden text-accent-orange font-medium">copied</span>
+                  </button>
+                </div>
+              </div>
             </div>
 
           </div>
@@ -802,9 +867,8 @@
               </button>
             </div>
             <code id="cmd-hash"
-              class="block font-mono text-sm text-cream bg-charcoal-code p-3 rounded-lg border border-charcoal-border overflow-x-auto selection:bg-accent-orange">Get-FileHash .\LockscreenGif-*-x64.msi -Algorithm SHA256</code>
-            <p class="font-sans text-xs text-textLightFaint mt-3">Compare the output with the SHA256SUMS file on the
-              GitHub Releases page.</p>
+              class="block font-mono text-xs sm:text-sm text-cream bg-charcoal-code p-3 rounded-lg border border-charcoal-border overflow-x-auto selection:bg-accent-orange">(Get-FileHash .\LockscreenGif-4.27.130-x64.msi -Algorithm SHA256).Hash -eq '93a94eba8c924d67950a9998aa028374bf91fb2db843bd053c98312061aab589'</code>
+            <p class="font-sans text-xs text-textLightMuted mt-3">Returns <code class="font-mono">True</code> if the file matches, without downloading <a id="sha256sums-win-link" href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/SHA256SUMS" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">SHA256SUMS</a> separately.</p>
           </div>
 
           <!-- SmartScreen Advisory Card -->
@@ -872,13 +936,20 @@
             <div>
               <a id="linux-card-appimage"
                 href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x86_64.AppImage"
+                aria-label="Download LockscreenGif for Linux Alpha (AppImage, 35.3 MiB)"
                 class="bg-charcoal hover:bg-black text-white font-sans font-medium text-sm px-5 py-2.5 rounded-full transition inline-flex items-center gap-1.5 mb-3 min-h-[44px]">
                 Download AppImage <span class="font-mono text-xs opacity-80" id="linux-card-appimage-size">(35.3
                   MiB)</span>
               </a>
-              <div class="font-mono text-[11px] text-textMuted break-all">
-                SHA-256: <span
-                  id="linux-card-appimage-sha">66e71a5cc6e9c82be18fbbea9d5016746ebefd3bfcfd446c16649b7b201dbb39</span>
+              <div class="pt-2.5 border-t border-cream-border flex items-center justify-between gap-2">
+                <div class="font-mono text-[11px] text-textMuted min-w-0">
+                  <span class="block uppercase text-[10px] tracking-wider">SHA-256</span>
+                  <code id="linux-card-appimage-sha" class="text-charcoal truncate block">66e71a5cc6e9c82be18fbbea9d5016746ebefd3bfcfd446c16649b7b201dbb39</code>
+                </div>
+                <button type="button" class="btn-copy-code shrink-0 text-xs font-mono text-charcoal hover:text-accent-orange px-2.5 py-1.5 rounded-full border border-cream-border min-h-[44px]" data-copy-target="linux-card-appimage-sha" aria-label="Copy AppImage SHA-256 checksum">
+                  <span class="copy-icon">copy</span>
+                  <span class="check-icon hidden text-accent-orange font-medium">copied</span>
+                </button>
               </div>
             </div>
           </div>
@@ -898,12 +969,19 @@
             <div>
               <a id="linux-card-deb"
                 href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-amd64.deb"
+                aria-label="Download LockscreenGif for Linux Alpha (.deb, 30.7 MiB)"
                 class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-5 py-2.5 rounded-full transition inline-flex items-center gap-1.5 mb-3 min-h-[44px]">
                 Download .deb <span class="font-mono text-xs opacity-75" id="linux-card-deb-size">(30.7 MiB)</span>
               </a>
-              <div class="font-mono text-[11px] text-textMuted break-all">
-                SHA-256: <span
-                  id="linux-card-deb-sha">89e2dec15790879fb154a77e25eca28817d453a2ab4320db8f589013e1243eb7</span>
+              <div class="pt-2.5 border-t border-cream-border flex items-center justify-between gap-2">
+                <div class="font-mono text-[11px] text-textMuted min-w-0">
+                  <span class="block uppercase text-[10px] tracking-wider">SHA-256</span>
+                  <code id="linux-card-deb-sha" class="text-charcoal truncate block">89e2dec15790879fb154a77e25eca28817d453a2ab4320db8f589013e1243eb7</code>
+                </div>
+                <button type="button" class="btn-copy-code shrink-0 text-xs font-mono text-charcoal hover:text-accent-orange px-2.5 py-1.5 rounded-full border border-cream-border min-h-[44px]" data-copy-target="linux-card-deb-sha" aria-label="Copy .deb SHA-256 checksum">
+                  <span class="copy-icon">copy</span>
+                  <span class="check-icon hidden text-accent-orange font-medium">copied</span>
+                </button>
               </div>
             </div>
           </div>
@@ -922,12 +1000,19 @@
             <div>
               <a id="linux-card-targz"
                 href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-linux-x64.tar.gz"
+                aria-label="Download LockscreenGif for Linux Alpha (.tar.gz, 37.7 MiB)"
                 class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-5 py-2.5 rounded-full transition inline-flex items-center gap-1.5 mb-3 min-h-[44px]">
                 Download .tar.gz <span class="font-mono text-xs opacity-75" id="linux-card-targz-size">(37.7 MiB)</span>
               </a>
-              <div class="font-mono text-[11px] text-textMuted break-all">
-                SHA-256: <span
-                  id="linux-card-targz-sha">68759dd4ffcc3f69d30ab3b3f49ae40480f2ad487ef4d6a7ae1d71c2f78b0f8e</span>
+              <div class="pt-2.5 border-t border-cream-border flex items-center justify-between gap-2">
+                <div class="font-mono text-[11px] text-textMuted min-w-0">
+                  <span class="block uppercase text-[10px] tracking-wider">SHA-256</span>
+                  <code id="linux-card-targz-sha" class="text-charcoal truncate block">68759dd4ffcc3f69d30ab3b3f49ae40480f2ad487ef4d6a7ae1d71c2f78b0f8e</code>
+                </div>
+                <button type="button" class="btn-copy-code shrink-0 text-xs font-mono text-charcoal hover:text-accent-orange px-2.5 py-1.5 rounded-full border border-cream-border min-h-[44px]" data-copy-target="linux-card-targz-sha" aria-label="Copy .tar.gz SHA-256 checksum">
+                  <span class="copy-icon">copy</span>
+                  <span class="check-icon hidden text-accent-orange font-medium">copied</span>
+                </button>
               </div>
             </div>
           </div>
@@ -959,6 +1044,87 @@
           </div>
         </div>
 
+        <!-- Linux Dependencies & Session Guide -->
+        <div id="linux-deps" class="rounded-2xl border border-cream-border p-6 sm:p-7 mb-12">
+          <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-2">DEPENDENCIES &amp; DESKTOP SUPPORT</span>
+          <h3 class="font-serif text-2xl text-charcoal font-normal mb-3">Which backend do I need? (Wayland vs. X11)</h3>
+          <p class="font-sans text-sm text-textMuted leading-relaxed mb-4">
+            Run <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">echo $XDG_SESSION_TYPE</code> in your terminal:
+          </p>
+          <ul class="space-y-2 font-sans text-sm text-textMuted leading-relaxed mb-5">
+            <li><strong class="text-charcoal font-medium">Wayland (wlroots):</strong> Uses <code class="font-mono text-xs">mpv</code> + <code class="font-mono text-xs">mpvpaper</code>. Supported on <strong class="text-charcoal font-medium">Hyprland</strong>, <strong class="text-charcoal font-medium">Sway</strong>, and <strong class="text-charcoal font-medium">Niri</strong> (experimental on KDE Plasma Wayland).</li>
+            <li><strong class="text-charcoal font-medium">GNOME on Wayland:</strong> <strong>Not supported</strong> &mdash; <code class="font-mono text-xs">mpvpaper</code> requires the <code class="font-mono text-xs">wlr-layer-shell</code> protocol, which GNOME&rsquo;s Mutter does not implement. Switch to an Xorg/X11 session or use a GNOME-native extension (such as Hidamari or Hanabi).</li>
+            <li><strong class="text-charcoal font-medium">X11 / Xorg:</strong> Uses <code class="font-mono text-xs">mpv</code> + <code class="font-mono text-xs">xwinwrap</code>.</li>
+          </ul>
+          <div class="bg-charcoal text-cream rounded-xl p-5 border border-charcoal-divider">
+            <div class="flex items-center justify-between mb-2">
+              <span class="font-mono text-xs uppercase tracking-wider text-textLightMuted">INSTALL RUNTIME DEPENDENCIES &middot; BASH</span>
+              <button type="button" class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none min-h-[44px]" data-copy-target="cmd-linux-deps" aria-label="Copy Linux dependency install commands">
+                <span class="copy-icon">copy</span>
+                <span class="check-icon hidden text-accent-orange font-medium">copied</span>
+              </button>
+            </div>
+            <pre><code id="cmd-linux-deps" class="terminal-code is-multiline block font-mono text-xs sm:text-sm leading-relaxed text-[#D8D4CA] overflow-x-auto selection:bg-accent-orange"># Debian / Ubuntu (mpv + ffmpeg; install mpvpaper or xwinwrap from your session's repo/source)
+sudo apt update &amp;&amp; sudo apt install -y mpv ffmpeg
+
+# Fedora
+sudo dnf install mpv ffmpeg
+
+# Arch Linux (mpvpaper / xwinwrap are available via AUR)
+sudo pacman -S mpv ffmpeg</code></pre>
+          </div>
+        </div>
+
+        <!-- Windows vs Linux Feature Comparison -->
+        <div class="rounded-2xl border border-cream-border overflow-hidden mb-12">
+          <div class="px-6 py-4 bg-cream-callout/60 border-b border-cream-border">
+            <h3 class="font-serif text-xl text-charcoal font-normal">Windows 11 vs. Linux Alpha</h3>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left font-sans text-sm border-collapse">
+              <thead>
+                <tr class="border-b border-cream-border font-mono text-xs uppercase tracking-wider text-textMuted">
+                  <th class="py-3 px-6">Feature</th>
+                  <th class="py-3 px-6">Windows 11</th>
+                  <th class="py-3 px-6">Linux (Alpha)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-cream-border text-textMuted">
+                <tr>
+                  <td class="py-3 px-6 font-medium text-charcoal">Animated lock screen</td>
+                  <td class="py-3 px-6">Yes (<code class="font-mono text-xs">SystemData</code> cache)</td>
+                  <td class="py-3 px-6">No (Windows-only)</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-6 font-medium text-charcoal">Live desktop wallpaper</td>
+                  <td class="py-3 px-6">Yes (Video, GIF, WebView2)</td>
+                  <td class="py-3 px-6">Yes (Video &amp; GIF via <code class="font-mono text-xs">mpvpaper</code> / <code class="font-mono text-xs">xwinwrap</code>)</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-6 font-medium text-charcoal">Video trimmer / optimizer</td>
+                  <td class="py-3 px-6">Yes (FFmpeg + Gifski)</td>
+                  <td class="py-3 px-6">Yes (FFmpeg optimizer)</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-6 font-medium text-charcoal">System tray mode</td>
+                  <td class="py-3 px-6">Yes (optional in Settings)</td>
+                  <td class="py-3 px-6">No</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-6 font-medium text-charcoal">Update check</td>
+                  <td class="py-3 px-6">In-app</td>
+                  <td class="py-3 px-6">GitHub release banner</td>
+                </tr>
+                <tr>
+                  <td class="py-3 px-6 font-medium text-charcoal">Diagnostics</td>
+                  <td class="py-3 px-6">ZIP export &amp; Report a problem</td>
+                  <td class="py-3 px-6">Diagnostics tab</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
         <!-- Install, Verify & Uninstall Code Blocks -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
           <div class="bg-charcoal text-cream rounded-2xl p-6 border border-charcoal-divider">
@@ -966,21 +1132,25 @@
               <span class="font-mono text-xs uppercase tracking-wider text-textLightMuted">INSTALL &amp; VERIFY &middot;
                 BASH</span>
               <button type="button"
-                class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none min-h-[36px]"
+                class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none min-h-[44px]"
                 data-copy-target="cmd-linux-install" aria-label="Copy Linux install commands">
                 <span class="copy-icon">copy</span>
                 <span class="check-icon hidden text-accent-orange font-medium">copied</span>
               </button>
             </div>
-            <pre><code id="cmd-linux-install" class="terminal-code is-multiline block font-mono text-xs sm:text-sm leading-relaxed text-[#D8D4CA] overflow-x-auto selection:bg-accent-orange"># 1. Verify checksum against SHA256SUMS
-sha256sum -c SHA256SUMS --ignore-missing
+            <pre><code id="cmd-linux-install" class="terminal-code is-multiline block font-mono text-xs sm:text-sm leading-relaxed text-[#D8D4CA] overflow-x-auto selection:bg-accent-orange"># 1. Verify AppImage without downloading SHA256SUMS
+echo "66e71a5cc6e9c82be18fbbea9d5016746ebefd3bfcfd446c16649b7b201dbb39  LockscreenGif-4.27.130-x86_64.AppImage" | sha256sum -c -
+
+# Or download SHA256SUMS and verify any file:
+# curl -fsSLO https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/SHA256SUMS
+# sha256sum -c SHA256SUMS --ignore-missing
 
 # 2a. Run AppImage
-chmod +x LockscreenGif-*-x86_64.AppImage
-./LockscreenGif-*-x86_64.AppImage
+chmod +x LockscreenGif-4.27.130-x86_64.AppImage
+./LockscreenGif-4.27.130-x86_64.AppImage
 
 # 2b. Or install .deb (Debian / Ubuntu)
-sudo apt install ./LockscreenGif-*-amd64.deb</code></pre>
+sudo apt install ./LockscreenGif-4.27.130-amd64.deb</code></pre>
           </div>
 
           <div class="bg-charcoal text-cream rounded-2xl p-6 border border-charcoal-divider">
@@ -988,7 +1158,7 @@ sudo apt install ./LockscreenGif-*-amd64.deb</code></pre>
               <span class="font-mono text-xs uppercase tracking-wider text-textLightMuted">UNINSTALL &middot;
                 BASH</span>
               <button type="button"
-                class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none min-h-[36px]"
+                class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none min-h-[44px]"
                 data-copy-target="cmd-linux-uninstall" aria-label="Copy Linux uninstall commands">
                 <span class="copy-icon">copy</span>
                 <span class="check-icon hidden text-accent-orange font-medium">copied</span>
@@ -998,7 +1168,7 @@ sudo apt install ./LockscreenGif-*-amd64.deb</code></pre>
 sudo apt remove lockscreengif
 
 # If using AppImage or .tar.gz
-rm -rf LockscreenGif-*-x86_64.AppImage ./LockscreenGif-*-linux-x64</code></pre>
+rm -rf LockscreenGif-4.27.130-x86_64.AppImage ./LockscreenGif-4.27.130-linux-x64</code></pre>
             <p class="font-sans text-xs text-textLightMuted mt-4">AppImage and .tar.gz builds do not modify system
               directories outside your user config.</p>
           </div>
@@ -1014,8 +1184,9 @@ rm -rf LockscreenGif-*-x86_64.AppImage ./LockscreenGif-*-linux-x64</code></pre>
 
           <!-- Left Column -->
           <div class="lg:col-span-4">
+            <span id="faq" class="sr-only" aria-hidden="true"></span>
             <h2 class="font-serif text-4xl sm:text-5xl text-charcoal font-normal leading-tight">
-              Troubleshooting &amp; common questions
+              Troubleshooting &amp; FAQ
             </h2>
             <p class="font-sans text-base text-textMuted leading-relaxed mt-4">
               Short answers to the things that actually go wrong: setup, compositor quirks and security prompts.
@@ -1107,7 +1278,7 @@ rm -rf LockscreenGif-*-x86_64.AppImage ./LockscreenGif-*-linux-x64</code></pre>
             </details>
 
             <!-- Question 5 -->
-            <details class="group">
+            <details id="faq-smartscreen" class="group">
               <summary class="flex items-center justify-between py-6 cursor-pointer select-none">
                 <span
                   class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">

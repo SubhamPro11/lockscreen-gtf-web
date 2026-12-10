@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initActiveNavObserver();
   initCopyCommand();
   initOsDetection();
-  fetchLiveReleaseData();
+  loadLocalReleaseData();
 });
 
 function initThemeSwitcher() {
@@ -19,44 +19,51 @@ function initThemeSwitcher() {
 
   function applyTheme(themeChoice) {
     const effectiveTheme = themeChoice === 'system' ? getSystemPreference() : themeChoice;
-    
-    if (effectiveTheme === 'dark') {
-      html.classList.add('dark');
-    } else {
-      html.classList.remove('dark');
-    }
+    html.classList.toggle('dark', effectiveTheme === 'dark');
 
     const metaThemeColor = document.querySelector('meta[name="theme-color"]');
     if (metaThemeColor) {
       metaThemeColor.setAttribute('content', effectiveTheme === 'dark' ? '#12110F' : '#EFEAE0');
     }
 
-    themeButtons.forEach(btn => {
-      const btnTheme = btn.getAttribute('data-theme');
-      const isActive = btnTheme === themeChoice;
+    themeButtons.forEach((btn) => {
+      const isActive = btn.getAttribute('data-theme') === themeChoice;
       btn.classList.toggle('is-active', isActive);
       btn.setAttribute('aria-checked', String(isActive));
+      btn.setAttribute('tabindex', isActive ? '0' : '-1');
     });
   }
 
   const savedTheme = localStorage.getItem(STORAGE_KEY) || 'system';
   applyTheme(savedTheme);
 
-  themeButtons.forEach(btn => {
+  themeButtons.forEach((btn) => {
     btn.addEventListener('click', () => {
       const chosenTheme = btn.getAttribute('data-theme');
       if (!chosenTheme) return;
       localStorage.setItem(STORAGE_KEY, chosenTheme);
       applyTheme(chosenTheme);
     });
+
+    btn.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const group = btn.closest('.theme-segmented-ctrl');
+      if (!group) return;
+      const items = [...group.querySelectorAll('.theme-pill-btn')];
+      const idx = items.indexOf(btn);
+      const next = items[(idx + (e.key === 'ArrowRight' ? 1 : -1) + items.length) % items.length];
+      if (next) {
+        e.preventDefault();
+        next.click();
+        next.focus();
+      }
+    });
   });
 
   if (window.matchMedia) {
     window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
       const currentChoice = localStorage.getItem(STORAGE_KEY) || 'system';
-      if (currentChoice === 'system') {
-        applyTheme('system');
-      }
+      if (currentChoice === 'system') applyTheme('system');
     });
   }
 }
@@ -85,7 +92,7 @@ function initMobileNav() {
     if (closeIcon) closeIcon.classList.toggle('hidden', !isOpen);
   });
 
-  mobileNav.querySelectorAll('a').forEach(link => {
+  mobileNav.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', () => {
       mobileNav.classList.add('hidden');
       toggleBtn.setAttribute('aria-expanded', 'false');
@@ -100,19 +107,21 @@ function initActiveNavObserver() {
   const navLinks = document.querySelectorAll('.nav-links .nav-link');
   if (!sections.length || !navLinks.length) return;
 
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const id = entry.target.getAttribute('id');
-        navLinks.forEach(link => {
-          const href = link.getAttribute('href');
-          link.classList.toggle('is-active', href === `#${id}`);
-        });
-      }
-    });
-  }, { rootMargin: '-20% 0px -60% 0px' });
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          navLinks.forEach((link) => {
+            link.classList.toggle('is-active', link.getAttribute('href') === `#${id}`);
+          });
+        }
+      });
+    },
+    { rootMargin: '-20% 0px -60% 0px' }
+  );
 
-  sections.forEach(sec => observer.observe(sec));
+  sections.forEach((sec) => observer.observe(sec));
 }
 
 function fallbackCopy(text) {
@@ -133,9 +142,17 @@ function copyToClipboard(text) {
   return fallbackCopy(text);
 }
 
+function announceCopy(message) {
+  const live = document.getElementById('copy-live-region');
+  if (!live) return;
+  live.textContent = '';
+  requestAnimationFrame(() => {
+    live.textContent = message;
+  });
+}
+
 function initCopyCommand() {
-  const buttons = document.querySelectorAll('.btn-copy-code');
-  buttons.forEach(btn => {
+  document.querySelectorAll('.btn-copy-code').forEach((btn) => {
     const targetId = btn.getAttribute('data-copy-target');
     const code = document.getElementById(targetId);
     if (!code) return;
@@ -152,7 +169,8 @@ function initCopyCommand() {
       if (copyIcon) copyIcon.classList.add('hidden');
       if (checkIcon) checkIcon.classList.remove('hidden');
       btn.classList.add('is-copied');
-      btn.setAttribute('aria-label', 'Command copied to clipboard');
+      btn.setAttribute('aria-label', 'Copied to clipboard');
+      announceCopy('Copied to clipboard.');
       setTimeout(() => {
         if (copyIcon) copyIcon.classList.remove('hidden');
         if (checkIcon) checkIcon.classList.add('hidden');
@@ -165,9 +183,15 @@ function initCopyCommand() {
 
 function initOsDetection() {
   const note = document.getElementById('os-detection-note');
+  const noteText = document.getElementById('os-detection-text');
   const winCard = document.getElementById('hero-win-card');
   const linuxCard = document.getElementById('hero-linux-card');
-  if (!note) return;
+  const mobileActions = document.getElementById('mobile-pc-actions');
+  const copyPageBtn = document.getElementById('btn-copy-page-link');
+  const sharePageBtn = document.getElementById('btn-share-page-link');
+  const navBtn = document.getElementById('nav-download-btn');
+  const mobileBtn = document.getElementById('mobile-download-btn');
+  if (!note || !noteText) return;
 
   try {
     const platform = (navigator.userAgentData?.platform || navigator.platform || '').toLowerCase();
@@ -175,23 +199,45 @@ function initOsDetection() {
     const isMobile = /android|iphone|ipad|ipod|mobile/.test(ua) || navigator.userAgentData?.mobile;
 
     if (isMobile) {
-      note.textContent = 'Viewing on a mobile device — open this page on your Windows 11 or Linux PC to download.';
+      noteText.textContent = 'Get it on your PC — copy or share this page to open on Windows 11 or Linux.';
       note.classList.remove('hidden');
+      if (mobileActions) mobileActions.classList.remove('hidden');
+      if (copyPageBtn) {
+        copyPageBtn.addEventListener('click', async () => {
+          await copyToClipboard(window.location.href);
+          copyPageBtn.textContent = 'Link copied';
+          announceCopy('Page link copied to clipboard.');
+          setTimeout(() => {
+            copyPageBtn.textContent = 'Copy link for PC';
+          }, 2000);
+        });
+      }
+      if (sharePageBtn && navigator.share) {
+        sharePageBtn.classList.remove('hidden');
+        sharePageBtn.addEventListener('click', () => {
+          navigator.share({ title: document.title, url: window.location.href }).catch(() => {});
+        });
+      }
       return;
     }
 
     if (platform.includes('linux') || ua.includes('linux')) {
-      note.textContent = "You're on Linux: the experimental Alpha build is highlighted below.";
+      noteText.textContent = "You're on Linux: the alpha build is below.";
       note.classList.remove('hidden');
       if (linuxCard) linuxCard.classList.add('ring-2', 'ring-accent-orange');
+      [navBtn, mobileBtn].forEach((btn) => {
+        if (btn) {
+          btn.textContent = 'Download for Linux (alpha)';
+          btn.href = '#hero-linux-card';
+        }
+      });
       return;
     }
 
     if (platform.includes('win') || ua.includes('windows')) {
-      note.textContent = 'Windows detected: the Windows 11 MSI installer (x64) is recommended.';
+      noteText.textContent = 'Windows detected: the Windows 11 MSI installer (x64) is recommended.';
       note.classList.remove('hidden');
       if (winCard) winCard.classList.add('ring-2', 'ring-accent-orange');
-      return;
     }
   } catch (_) {}
 }
@@ -199,122 +245,126 @@ function initOsDetection() {
 function isSafeReleaseUrl(url) {
   try {
     const parsed = new URL(url);
-    return parsed.protocol === 'https:' &&
-      (parsed.hostname === 'github.com' || parsed.hostname.endsWith('.github.com') || parsed.hostname === 'objects.githubusercontent.com');
+    return (
+      parsed.protocol === 'https:' &&
+      (parsed.hostname === 'github.com' ||
+        parsed.hostname.endsWith('.github.com') ||
+        parsed.hostname === 'objects.githubusercontent.com')
+    );
   } catch {
     return false;
   }
 }
 
-function formatMiB(bytes) {
-  if (!bytes || typeof bytes !== 'number') return '';
-  return `(${(bytes / (1024 * 1024)).toFixed(1)} MiB)`;
-}
-
-function parseSha256Sums(text) {
-  const map = {};
-  if (!text) return map;
-  for (const line of text.split(/\r?\n/)) {
-    const match = line.trim().match(/^([a-fA-F0-9]{64})\s+\*?(.+)$/);
-    if (match) map[match[2].trim()] = match[1].toLowerCase();
-  }
-  return map;
-}
-
-function extractVersion(tagOrName) {
-  const m = (tagOrName || '').match(/(\d+\.\d+\.\d+)/);
-  return m ? `v${m[1]}` : tagOrName;
-}
-
-async function fetchLiveReleaseData() {
+async function loadLocalReleaseData() {
   try {
-    // Use /releases (not /releases/latest) so prereleases such as alpha builds are included
-    const res = await fetch('https://api.github.com/repos/SubhamPro11/lockscreengtf/releases?per_page=15');
+    const res = await fetch('data/release.json');
     if (!res.ok) return;
-    const releases = await res.json();
-    if (!Array.isArray(releases) || !releases.length) return;
+    const data = await res.json();
+    if (!data?.assets) return;
 
-    const winRelease = releases.find(r => !r.draft && r.assets?.some(a => a.name.endsWith('.msi')));
-    const linuxRelease = releases.find(r => !r.draft && r.assets?.some(a => a.name.endsWith('.AppImage') || a.name.endsWith('.deb')));
+    const verLabel = `v${data.version}`;
+    ['win-version-badge', 'linux-version-badge', 'linux-section-version'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = verLabel;
+    });
 
-    if (winRelease) {
-      const msiAsset = winRelease.assets.find(a => a.name.endsWith('.msi'));
-      const zipAsset = winRelease.assets.find(a => a.name.endsWith('-win-x64.zip') || (a.name.endsWith('.zip') && !a.name.includes('linux')));
-      if (msiAsset && isSafeReleaseUrl(msiAsset.browser_download_url)) {
-        ['hero-btn-download', 'nav-download-btn', 'mobile-download-btn', 'req-btn-msi'].forEach(id => {
-          const el = document.getElementById(id);
-          if (el) el.href = msiAsset.browser_download_url;
-        });
-        const sizeEl = document.getElementById('win-msi-size');
-        if (sizeEl && msiAsset.size) sizeEl.textContent = formatMiB(msiAsset.size);
-      }
-      if (zipAsset && isSafeReleaseUrl(zipAsset.browser_download_url)) {
-        ['hero-btn-zip', 'req-btn-zip'].forEach(id => {
-          const el = document.getElementById(id);
-          if (el) el.href = zipAsset.browser_download_url;
-        });
-        const sizeEl = document.getElementById('win-zip-size');
-        if (sizeEl && zipAsset.size) sizeEl.textContent = formatMiB(zipAsset.size);
-      }
-      const winVer = document.getElementById('win-version-badge');
-      if (winVer) winVer.textContent = extractVersion(winRelease.name || winRelease.tag_name);
+    const { msi, zip, appimage, deb, targz, sha256sums } = data.assets;
 
-      const sumsAsset = winRelease.assets.find(a => a.name === 'SHA256SUMS');
-      if (winRelease.tag_name !== 'build-130' && sumsAsset && isSafeReleaseUrl(sumsAsset.browser_download_url)) {
-        const el = document.getElementById('win-msi-sha');
-        if (el) el.textContent = 'Verify via SHA256SUMS on GitHub Releases';
+    if (msi && isSafeReleaseUrl(msi.url)) {
+      ['hero-btn-download', 'req-btn-msi'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = msi.url;
+      });
+      ['win-msi-size', 'req-msi-size'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = `(${msi.sizeMiB})`;
+      });
+      ['win-msi-sha', 'req-msi-sha'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = msi.sha256;
+      });
+      const cmdHash = document.getElementById('cmd-hash');
+      if (cmdHash) {
+        cmdHash.textContent = `(Get-FileHash .\\${msi.name} -Algorithm SHA256).Hash -eq '${msi.sha256}'`;
       }
     }
 
-    if (linuxRelease) {
-      const appImage = linuxRelease.assets.find(a => a.name.endsWith('.AppImage'));
-      const deb = linuxRelease.assets.find(a => a.name.endsWith('.deb'));
-      const targz = linuxRelease.assets.find(a => a.name.endsWith('.tar.gz'));
-
-      if (appImage && isSafeReleaseUrl(appImage.browser_download_url)) {
-        ['hero-btn-appimage', 'linux-card-appimage'].forEach(id => {
-          const el = document.getElementById(id);
-          if (el) el.href = appImage.browser_download_url;
-        });
-        ['linux-appimage-size', 'linux-card-appimage-size'].forEach(id => {
-          const el = document.getElementById(id);
-          if (el && appImage.size) el.textContent = formatMiB(appImage.size);
-        });
-      }
-      if (deb && isSafeReleaseUrl(deb.browser_download_url)) {
-        ['hero-btn-deb', 'linux-card-deb'].forEach(id => {
-          const el = document.getElementById(id);
-          if (el) el.href = deb.browser_download_url;
-        });
-        const cardSize = document.getElementById('linux-card-deb-size');
-        if (cardSize && deb.size) cardSize.textContent = formatMiB(deb.size);
-      }
-      if (targz && isSafeReleaseUrl(targz.browser_download_url)) {
-        ['hero-btn-targz', 'linux-card-targz'].forEach(id => {
-          const el = document.getElementById(id);
-          if (el) el.href = targz.browser_download_url;
-        });
-        const cardSize = document.getElementById('linux-card-targz-size');
-        if (cardSize && targz.size) cardSize.textContent = formatMiB(targz.size);
-      }
-
-      const ver = extractVersion(linuxRelease.name || linuxRelease.tag_name);
-      ['linux-version-badge', 'linux-section-version'].forEach(id => {
+    if (zip && isSafeReleaseUrl(zip.url)) {
+      ['hero-btn-zip', 'req-btn-zip'].forEach((id) => {
         const el = document.getElementById(id);
-        if (el) el.textContent = ver;
+        if (el) el.href = zip.url;
       });
-      const notesLink = document.getElementById('release-notes-link');
-      const tagLabel = document.getElementById('release-tag-label');
-      if (notesLink && isSafeReleaseUrl(linuxRelease.html_url)) notesLink.href = linuxRelease.html_url;
-      if (tagLabel) tagLabel.textContent = linuxRelease.tag_name;
+      ['win-zip-size', 'req-zip-size'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = `(${zip.sizeMiB})`;
+      });
+      const shaEl = document.getElementById('win-zip-sha');
+      if (shaEl) shaEl.textContent = zip.sha256;
+    }
 
-      const sumsAsset = linuxRelease.assets.find(a => a.name === 'SHA256SUMS');
-      if (linuxRelease.tag_name !== 'build-130' && sumsAsset && isSafeReleaseUrl(sumsAsset.browser_download_url)) {
-        ['linux-appimage-sha', 'linux-card-appimage-sha', 'linux-card-deb-sha', 'linux-card-targz-sha'].forEach(id => {
-          const el = document.getElementById(id);
-          if (el) el.textContent = 'Verify via SHA256SUMS on GitHub Releases';
-        });
-      }
+    if (appimage && isSafeReleaseUrl(appimage.url)) {
+      ['hero-btn-appimage', 'linux-card-appimage'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = appimage.url;
+      });
+      ['linux-appimage-size', 'linux-card-appimage-size'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = `(${appimage.sizeMiB})`;
+      });
+      ['linux-appimage-sha', 'linux-card-appimage-sha'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = appimage.sha256;
+      });
+    }
+
+    if (deb && isSafeReleaseUrl(deb.url)) {
+      ['hero-btn-deb', 'linux-card-deb'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = deb.url;
+      });
+      ['linux-deb-size', 'linux-card-deb-size'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = `(${deb.sizeMiB})`;
+      });
+      const shaEl = document.getElementById('linux-card-deb-sha');
+      if (shaEl) shaEl.textContent = deb.sha256;
+    }
+
+    if (targz && isSafeReleaseUrl(targz.url)) {
+      ['hero-btn-targz', 'linux-card-targz'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.href = targz.url;
+      });
+      ['linux-targz-size', 'linux-card-targz-size'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = `(${targz.sizeMiB})`;
+      });
+      const shaEl = document.getElementById('linux-card-targz-sha');
+      if (shaEl) shaEl.textContent = targz.sha256;
+    }
+
+    if (sha256sums && isSafeReleaseUrl(sha256sums.url)) {
+      const el = document.getElementById('sha256sums-win-link');
+      if (el) el.href = sha256sums.url;
+    }
+
+    const notesLink = document.getElementById('release-notes-link');
+    const tagLabel = document.getElementById('release-tag-label');
+    if (notesLink && isSafeReleaseUrl(data.releaseUrl)) notesLink.href = data.releaseUrl;
+    if (tagLabel) tagLabel.textContent = data.tag;
+
+    const whatsNewTag = document.getElementById('whats-new-tag');
+    const whatsNewList = document.getElementById('whats-new-list');
+    if (whatsNewTag) whatsNewTag.textContent = data.tag.toUpperCase();
+    if (whatsNewList && Array.isArray(data.whatsNew) && data.whatsNew.length) {
+      whatsNewList.replaceChildren(
+        ...data.whatsNew.map((item) => {
+          const li = document.createElement('li');
+          li.textContent = item;
+          return li;
+        })
+      );
     }
   } catch (_) {}
 }

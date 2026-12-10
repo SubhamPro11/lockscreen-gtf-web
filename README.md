@@ -102,6 +102,19 @@ Configuration is defined in [`wrangler.jsonc`](wrangler.jsonc) pointing to the r
 
 ---
 
+## How to publish a new release
+
+1. Run the release sync script with an explicit tag (never `latest`, because GitHub's `/releases/latest` skips pre-releases):
+
+```bash
+node scripts/update-release-data.mjs build-130
+```
+
+2. Verify `data/release.json` has the expected version, sizes, and SHA-256 hashes, then run `npm test`.
+3. Rebuild `css/tailwind.css` if you changed any HTML classes, commit, and deploy via `npm run deploy`.
+
+---
+
 ## Checksum Verification
 
 To verify the integrity of the downloaded MSI package against official release hashes:

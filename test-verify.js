@@ -13,10 +13,14 @@ assert(html.includes('Diagnostics panel'), 'index.html missing diagnostics workf
 assert(html.includes('btn-copy-build'), 'index.html missing build copy button');
 
 // Nav anchor targets exist
-const navTargets = ['how-it-works', 'requirements', 'linux-alpha', 'troubleshooting', 'opensource', 'privacy'];
+const navTargets = ['how-it-works', 'requirements', 'linux-alpha', 'linux-deps', 'troubleshooting', 'faq', 'faq-smartscreen', 'opensource', 'privacy'];
 navTargets.forEach(target => {
   assert(html.includes(`id="${target}"`), `Target id="${target}" not found in index.html`);
 });
+
+assert(!/\bTODO\b/i.test(html), 'index.html must not contain TODO placeholders');
+assert(!/\blorem\b/i.test(html), 'index.html must not contain lorem ipsum');
+assert(!/\bundefined\b/.test(html), 'index.html must not contain undefined strings');
 
 assert(html.includes('linux-alpha'), 'index.html missing linux-alpha reference');
 assert(html.includes('css/tailwind.css'), 'index.html missing static tailwind.css');
@@ -45,6 +49,9 @@ assert(readme.includes('CommunityToolkit.Mvvm'), 'README.md missing CommunityToo
 // 4. Verify local assets
 assert(fs.existsSync('assets/overhead-desk-workstation.jpg'), 'Missing overhead-desk-workstation.jpg asset');
 assert(fs.existsSync('assets/lockscreen-preview.webp'), 'Missing lockscreen-preview.webp asset');
+assert(fs.existsSync('assets/og-card.png'), 'Missing og-card.png asset');
+assert(fs.existsSync('data/release.json'), 'Missing data/release.json');
+assert(fs.existsSync('scripts/update-release-data.mjs'), 'Missing scripts/update-release-data.mjs');
 assert(fs.existsSync('css/tailwind.css'), 'Missing compiled css/tailwind.css');
 
 console.log('ALL CHECKS PASSED!');

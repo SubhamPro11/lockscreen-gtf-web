@@ -1,27 +1,35 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
   <title>LockscreenGif — Animated lock screens &amp; live wallpapers (Windows 11 &amp; Linux Alpha)</title>
-  <meta content="Put an animated GIF or video on your Windows 11 lock screen, or try the new Linux Alpha build for live desktop wallpapers. Free, open source, MIT licensed." name="description"/>
-  <meta content="#EFEAE0" name="theme-color"/>
-  <link rel="canonical" href="https://lockscreen-gtf-web.morbius.workers.dev/"/>
+  <meta
+    content="Put an animated GIF or video on your Windows 11 lock screen, or try the new Linux Alpha build for live desktop wallpapers. Free, open source, MIT licensed."
+    name="description" />
+  <meta content="#EFEAE0" name="theme-color" />
+  <link rel="canonical" href="https://lockscreen-gtf-web.morbius.workers.dev/" />
 
   <!-- Security Headers & Content Security Policy -->
-  <meta http-equiv="X-Content-Type-Options" content="nosniff"/>
-  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin"/>
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
 
   <!-- Open Graph / Social Sharing -->
-  <meta content="website" property="og:type"/>
-  <meta content="https://lockscreen-gtf-web.morbius.workers.dev/" property="og:url"/>
-  <meta content="LockscreenGif — Animated lock screens &amp; live wallpapers" property="og:title"/>
-  <meta content="Native Windows 11 lock screen &amp; live wallpaper app, plus a new experimental Linux Alpha build. Free, open source, MIT licensed." property="og:description"/>
-  <meta content="https://lockscreen-gtf-web.morbius.workers.dev/assets/overhead-desk-workstation.jpg" property="og:image"/>
-  <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="LockscreenGif — Animated lock screens &amp; live wallpapers"/>
-  <meta name="twitter:description" content="Native Windows 11 lock screen &amp; live wallpaper app, plus a new experimental Linux Alpha build."/>
-  <meta name="twitter:image" content="https://lockscreen-gtf-web.morbius.workers.dev/assets/overhead-desk-workstation.jpg"/>
+  <meta content="website" property="og:type" />
+  <meta content="https://lockscreen-gtf-web.morbius.workers.dev/" property="og:url" />
+  <meta content="LockscreenGif — Animated lock screens &amp; live wallpapers" property="og:title" />
+  <meta
+    content="Native Windows 11 lock screen &amp; live wallpaper app, plus a new experimental Linux Alpha build. Free, open source, MIT licensed."
+    property="og:description" />
+  <meta content="https://lockscreen-gtf-web.morbius.workers.dev/assets/overhead-desk-workstation.jpg"
+    property="og:image" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LockscreenGif — Animated lock screens &amp; live wallpapers" />
+  <meta name="twitter:description"
+    content="Native Windows 11 lock screen &amp; live wallpaper app, plus a new experimental Linux Alpha build." />
+  <meta name="twitter:image"
+    content="https://lockscreen-gtf-web.morbius.workers.dev/assets/overhead-desk-workstation.jpg" />
 
   <script type="application/ld+json">
   {
@@ -41,16 +49,19 @@
     }
   }
   </script>
-  
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%231B1A17'/><circle cx='8' cy='16' r='3.5' fill='%23E8512A'/></svg>">
+
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%231B1A17'/><circle cx='8' cy='16' r='3.5' fill='%23E8512A'/></svg>">
 
   <!-- Google Fonts: Fraunces (Editorial Serif) + DM Sans + DM Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&amp;display=swap" rel="stylesheet"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,400&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&amp;display=swap"
+    rel="stylesheet" />
 
   <!-- Pre-compiled Static Tailwind CSS -->
-  <link rel="stylesheet" href="css/tailwind.css"/>
+  <link rel="stylesheet" href="css/tailwind.css" />
 
   <style>
     body {
@@ -220,7 +231,10 @@
       html {
         scroll-behavior: auto !important;
       }
-      *, *::before, *::after {
+
+      *,
+      *::before,
+      *::after {
         transition-duration: 0.01ms !important;
         animation-duration: 0.01ms !important;
       }
@@ -232,9 +246,10 @@
     }
 
     /* Details marker reset */
-    details > summary::-webkit-details-marker {
+    details>summary::-webkit-details-marker {
       display: none;
     }
+
     details summary {
       list-style: none;
     }
@@ -244,6 +259,7 @@
       content: "+";
       display: inline-block;
     }
+
     details[open] .faq-icon::before {
       content: "−";
     }
@@ -254,6 +270,7 @@
       font-weight: 500;
       position: relative;
     }
+
     .nav-link.is-active::after {
       content: "";
       position: absolute;
@@ -269,6 +286,7 @@
     .site-header {
       background-color: #EFEAE0;
     }
+
     .site-header.is-scrolled {
       border-bottom: 1px solid #DFD9CB;
     }
@@ -279,18 +297,21 @@
     }
   </style>
 </head>
+
 <body class="bg-cream text-charcoal min-h-screen flex flex-col">
 
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-charcoal focus:text-cream focus:px-4 focus:py-2.5 focus:rounded-full focus:text-sm focus:font-medium focus:shadow-lg">
+  <a href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-charcoal focus:text-cream focus:px-4 focus:py-2.5 focus:rounded-full focus:text-sm focus:font-medium focus:shadow-lg">
     Skip to main content
   </a>
 
   <!-- ==================== HEADER ==================== -->
   <header class="site-header sticky top-0 z-50 transition-colors duration-200">
     <div class="max-w-[1240px] mx-auto px-6 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
-      
+
       <!-- Brand Logo -->
-      <a href="#" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-orange rounded-lg">
+      <a href="#"
+        class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-orange rounded-lg">
         <div class="w-6 h-6 rounded-[6px] bg-charcoal flex items-center justify-center relative shadow-sm">
           <div class="w-2.5 h-2.5 rounded-full bg-accent-orange -translate-x-[2px] translate-y-[2px]"></div>
         </div>
@@ -299,37 +320,62 @@
 
       <!-- Desktop Navigation -->
       <nav class="hidden md:flex items-center gap-7 nav-links" aria-label="Main Navigation">
-        <a href="#how-it-works" class="nav-link font-sans text-[15px] text-charcoal/80 hover:text-charcoal transition-colors">How it works</a>
-        <a href="#requirements" class="nav-link font-sans text-[15px] text-charcoal/80 hover:text-charcoal transition-colors">Requirements</a>
-        <a href="#linux-alpha" class="nav-link font-sans text-[15px] text-charcoal/80 hover:text-charcoal transition-colors">Linux Alpha</a>
-        <a href="#troubleshooting" class="nav-link font-sans text-[15px] text-charcoal/80 hover:text-charcoal transition-colors">FAQ</a>
-        <a href="#opensource" class="nav-link font-sans text-[15px] text-charcoal/80 hover:text-charcoal transition-colors">Source</a>
+        <a href="#how-it-works"
+          class="nav-link font-sans text-[15px] text-charcoal/80 hover:text-charcoal transition-colors">How it works</a>
+        <a href="#requirements"
+          class="nav-link font-sans text-[15px] text-charcoal/80 hover:text-charcoal transition-colors">Requirements</a>
+        <a href="#linux-alpha"
+          class="nav-link font-sans text-[15px] text-charcoal/80 hover:text-charcoal transition-colors">Linux Alpha</a>
+        <a href="#troubleshooting"
+          class="nav-link font-sans text-[15px] text-charcoal/80 hover:text-charcoal transition-colors">FAQ</a>
+        <a href="#opensource"
+          class="nav-link font-sans text-[15px] text-charcoal/80 hover:text-charcoal transition-colors">Source</a>
       </nav>
 
       <!-- Desktop Download & Theme Switcher -->
       <div class="hidden md:flex items-center gap-4">
         <!-- Rounded Pill Theme Switcher -->
         <div class="theme-segmented-ctrl" role="radiogroup" aria-label="Appearance switcher">
-          <button type="button" data-theme="light" class="theme-pill-btn" title="Light theme" aria-label="Light theme" aria-checked="false" role="radio">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <button type="button" data-theme="light" class="theme-pill-btn" title="Light theme" aria-label="Light theme"
+            aria-checked="false" role="radio">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="5" />
+              <path
+                d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
           </button>
-          <button type="button" data-theme="dark" class="theme-pill-btn" title="Dark theme" aria-label="Dark theme" aria-checked="false" role="radio">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <button type="button" data-theme="dark" class="theme-pill-btn" title="Dark theme" aria-label="Dark theme"
+            aria-checked="false" role="radio">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
           </button>
-          <button type="button" data-theme="system" class="theme-pill-btn" title="Follow system theme" aria-label="Follow system theme" aria-checked="false" role="radio">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8M12 17v4"/></svg>
+          <button type="button" data-theme="system" class="theme-pill-btn" title="Follow system theme"
+            aria-label="Follow system theme" aria-checked="false" role="radio">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+              <path d="M8 21h8M12 17v4" />
+            </svg>
           </button>
         </div>
 
-        <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x64.msi" id="nav-download-btn" class="bg-charcoal hover:bg-black text-white text-[14px] font-sans font-medium px-5 py-2.5 rounded-full transition shadow-sm hover:shadow">
+        <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x64.msi"
+          id="nav-download-btn"
+          class="bg-charcoal hover:bg-black text-white text-[14px] font-sans font-medium px-5 py-2.5 rounded-full transition shadow-sm hover:shadow">
           Download MSI
         </a>
       </div>
 
       <!-- Mobile Menu Toggle -->
-      <button id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" class="md:hidden p-2 rounded-full text-charcoal hover:bg-black/5 focus:outline-none focus:ring-2 focus:ring-accent-orange">
-        <svg class="w-6 h-6 menu-open-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-        <svg class="w-6 h-6 menu-close-icon hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      <button id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav"
+        aria-label="Toggle navigation menu"
+        class="md:hidden p-2 rounded-full text-charcoal hover:bg-black/5 focus:outline-none focus:ring-2 focus:ring-accent-orange">
+        <svg class="w-6 h-6 menu-open-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg class="w-6 h-6 menu-close-icon hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
       </button>
 
     </div>
@@ -345,18 +391,32 @@
         <div class="flex items-center justify-between py-2 border-t border-cream-border">
           <span class="text-sm font-sans text-charcoal/80">Appearance</span>
           <div class="theme-segmented-ctrl" role="radiogroup" aria-label="Mobile appearance switcher">
-            <button type="button" data-theme="light" class="theme-pill-btn" title="Light theme" aria-label="Light theme" aria-checked="false" role="radio">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <button type="button" data-theme="light" class="theme-pill-btn" title="Light theme" aria-label="Light theme"
+              aria-checked="false" role="radio">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="5" />
+                <path
+                  d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+              </svg>
             </button>
-            <button type="button" data-theme="dark" class="theme-pill-btn" title="Dark theme" aria-label="Dark theme" aria-checked="false" role="radio">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <button type="button" data-theme="dark" class="theme-pill-btn" title="Dark theme" aria-label="Dark theme"
+              aria-checked="false" role="radio">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
             </button>
-            <button type="button" data-theme="system" class="theme-pill-btn" title="Follow system theme" aria-label="Follow system theme" aria-checked="false" role="radio">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8M12 17v4"/></svg>
+            <button type="button" data-theme="system" class="theme-pill-btn" title="Follow system theme"
+              aria-label="Follow system theme" aria-checked="false" role="radio">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
             </button>
           </div>
         </div>
-        <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x64.msi" id="mobile-download-btn" class="bg-charcoal text-white text-center py-3 rounded-full font-medium mt-1">Download MSI (v4.27.130)</a>
+        <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x64.msi"
+          id="mobile-download-btn"
+          class="bg-charcoal text-white text-center py-3 rounded-full font-medium mt-1">Download MSI (v4.27.130)</a>
       </nav>
     </div>
   </header>
@@ -367,45 +427,56 @@
     <!-- ==================== HERO SECTION ==================== -->
     <section class="max-w-[1240px] mx-auto px-6 sm:px-8 lg:px-12 pt-12 pb-20 md:pt-20 md:pb-28">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-        
+
         <!-- Hero Left Column -->
         <div class="lg:col-span-7">
-          
+
           <!-- Eyebrow Badge -->
-          <div class="font-mono text-xs font-medium tracking-wider uppercase text-accent-orange flex items-center gap-2 mb-6">
+          <div
+            class="font-mono text-xs font-medium tracking-wider uppercase text-accent-orange flex items-center gap-2 mb-6">
             <span class="w-2 h-2 rounded-full bg-accent-orange inline-block"></span>
             <span>FREE &middot; MIT LICENSE &middot; WINDOWS 11 &amp; LINUX ALPHA</span>
           </div>
 
           <!-- Headline -->
-          <h1 class="font-serif text-5xl sm:text-6xl lg:text-[64px] leading-[1.08] text-charcoal font-normal tracking-tight mb-6">
-            Put a <span class="italic text-accent-orange font-normal">GIF</span> on your<br class="hidden sm:inline"/>
+          <h1
+            class="font-serif text-5xl sm:text-6xl lg:text-[64px] leading-[1.08] text-charcoal font-normal tracking-tight mb-6">
+            Put a <span class="italic text-accent-orange font-normal">GIF</span> on your<br class="hidden sm:inline" />
             Windows lock screen.
           </h1>
 
           <!-- Subhead Paragraph -->
           <p class="font-sans text-lg sm:text-[19px] leading-relaxed text-textMuted mb-6 max-w-xl">
-            Windows Settings only accepts still pictures. LockscreenGif is a native WinUI 3 app that writes your frames straight into the lock screen image cache (plus live desktop wallpapers) with zero background daemons. Now also available for Linux in early Alpha.
+            Windows Settings only accepts still pictures. LockscreenGif is a native WinUI 3 app that writes your frames straight into the lock screen image cache via a one-time helper that exits afterward, plus optional live desktop wallpapers. Now also available for Linux in early Alpha.
           </p>
 
           <!-- OS Detection Banner (populated by JS) -->
-          <div id="os-detection-note" class="hidden mb-5 px-4 py-2.5 rounded-xl bg-cream-callout border border-cream-border font-mono text-xs text-charcoal" role="status" aria-live="polite"></div>
+          <div id="os-detection-note"
+            class="hidden mb-5 px-4 py-2.5 rounded-xl bg-cream-callout border border-cream-border font-mono text-xs text-charcoal"
+            role="status" aria-live="polite"></div>
 
           <!-- Download Cards Grid (Windows Primary + Linux Alpha) -->
           <div id="download-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
-            
+
             <!-- Windows 11 Primary Card -->
-            <div id="hero-win-card" class="rounded-2xl border border-cream-border bg-cream-callout/60 p-5 flex flex-col justify-between transition">
+            <div id="hero-win-card"
+              class="rounded-2xl border border-cream-border bg-cream-callout/60 p-5 flex flex-col justify-between transition">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-2">
-                  <span class="font-mono text-xs uppercase tracking-wider text-charcoal font-medium">Windows 11 (x64)</span>
-                  <span id="win-version-badge" class="font-mono text-[11px] text-charcoal bg-cream-badge px-2 py-0.5 rounded-full">v4.27.130</span>
+                  <span class="font-mono text-xs uppercase tracking-wider text-charcoal font-medium">Windows 11
+                    (x64)</span>
+                  <span id="win-version-badge"
+                    class="font-mono text-[11px] text-charcoal bg-cream-badge px-2 py-0.5 rounded-full">v4.27.130</span>
                 </div>
                 <div class="flex flex-wrap items-center gap-2.5 mb-3">
-                  <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x64.msi" id="hero-btn-download" class="bg-charcoal hover:bg-black text-white font-sans font-medium text-sm px-5 py-2.5 rounded-full transition shadow-sm hover:shadow inline-flex items-center gap-1.5 min-h-[44px]">
+                  <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x64.msi"
+                    id="hero-btn-download"
+                    class="bg-charcoal hover:bg-black text-white font-sans font-medium text-sm px-5 py-2.5 rounded-full transition shadow-sm hover:shadow inline-flex items-center gap-1.5 min-h-[44px]">
                     Download MSI <span id="win-msi-size" class="font-mono text-xs opacity-80">(95.0 MiB)</span>
                   </a>
-                  <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-win-x64.zip" id="hero-btn-zip" class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-4 py-2.5 rounded-full transition inline-flex items-center gap-1.5 min-h-[44px]">
+                  <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-win-x64.zip"
+                    id="hero-btn-zip"
+                    class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-4 py-2.5 rounded-full transition inline-flex items-center gap-1.5 min-h-[44px]">
                     ZIP <span id="win-zip-size" class="font-mono text-xs opacity-75">(93.9 MiB)</span>
                   </a>
                 </div>
@@ -413,9 +484,12 @@
               <div class="pt-2.5 border-t border-cream-border flex items-center justify-between gap-2">
                 <div class="min-w-0">
                   <span class="font-mono text-[10px] uppercase tracking-wider text-textMuted block">MSI SHA-256</span>
-                  <code id="win-msi-sha" class="font-mono text-[11px] text-charcoal truncate block">93a94eba8c924d67950a9998aa028374bf91fb2db843bd053c98312061aab589</code>
+                  <code id="win-msi-sha"
+                    class="font-mono text-[11px] text-charcoal truncate block">93a94eba8c924d67950a9998aa028374bf91fb2db843bd053c98312061aab589</code>
                 </div>
-                <button type="button" class="btn-copy-code shrink-0 text-xs font-mono text-charcoal hover:text-accent-orange px-2.5 py-1.5 rounded-full border border-cream-border min-h-[36px]" data-copy-target="win-msi-sha" aria-label="Copy Windows MSI SHA-256 checksum">
+                <button type="button"
+                  class="btn-copy-code shrink-0 text-xs font-mono text-charcoal hover:text-accent-orange px-2.5 py-1.5 rounded-full border border-cream-border min-h-[36px]"
+                  data-copy-target="win-msi-sha" aria-label="Copy Windows MSI SHA-256 checksum">
                   <span class="copy-icon">copy</span>
                   <span class="check-icon hidden text-accent-orange font-medium">copied</span>
                 </button>
@@ -423,33 +497,46 @@
             </div>
 
             <!-- Linux Alpha Card -->
-            <div id="hero-linux-card" class="rounded-2xl border border-cream-border bg-cream-callout/40 p-5 flex flex-col justify-between transition">
+            <div id="hero-linux-card"
+              class="rounded-2xl border border-cream-border bg-cream-callout/40 p-5 flex flex-col justify-between transition">
               <div>
                 <div class="flex items-center justify-between gap-2 mb-2">
                   <span class="font-mono text-xs uppercase tracking-wider text-charcoal font-medium">Linux (x64)</span>
-                  <span class="font-mono text-[11px] uppercase tracking-wider bg-accent-orange text-white px-2 py-0.5 rounded-full font-medium" style="background-color:#C93D1A;">ALPHA</span>
+                  <span
+                    class="font-mono text-[11px] uppercase tracking-wider bg-accent-orange text-white px-2 py-0.5 rounded-full font-medium"
+                    style="background-color:#C93D1A;">ALPHA</span>
                 </div>
                 <p class="font-sans text-xs text-textMuted leading-relaxed mb-3">
-                  Experimental build (<span id="linux-version-badge" class="font-mono">v4.27.130</span>). Requires <code class="font-mono">mpv</code> + <code class="font-mono">mpvpaper</code> or <code class="font-mono">xwinwrap</code>.
+                  Linux alpha (<span id="linux-version-badge" class="font-mono">v4.27.130</span>): live desktop wallpapers only. Lock screen animation is Windows-only.
                 </p>
                 <div class="flex flex-wrap items-center gap-2 mb-3">
-                  <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x86_64.AppImage" id="hero-btn-appimage" class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-4 py-2 rounded-full transition inline-flex items-center gap-1 min-h-[44px]">
+                  <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x86_64.AppImage"
+                    id="hero-btn-appimage"
+                    class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-4 py-2 rounded-full transition inline-flex items-center gap-1 min-h-[44px]">
                     AppImage <span id="linux-appimage-size" class="font-mono text-xs opacity-75">(35.3 MiB)</span>
                   </a>
-                  <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-amd64.deb" id="hero-btn-deb" class="border border-cream-border hover:border-charcoal text-charcoal font-mono text-xs px-3.5 py-2 rounded-full transition inline-flex items-center min-h-[44px]">
+                  <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-amd64.deb"
+                    id="hero-btn-deb"
+                    class="border border-cream-border hover:border-charcoal text-charcoal font-mono text-xs px-3.5 py-2 rounded-full transition inline-flex items-center min-h-[44px]">
                     .deb <span id="linux-deb-size" class="ml-1 opacity-75">(30.7M)</span>
                   </a>
-                  <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-linux-x64.tar.gz" id="hero-btn-targz" class="border border-cream-border hover:border-charcoal text-charcoal font-mono text-xs px-3.5 py-2 rounded-full transition inline-flex items-center min-h-[44px]">
+                  <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-linux-x64.tar.gz"
+                    id="hero-btn-targz"
+                    class="border border-cream-border hover:border-charcoal text-charcoal font-mono text-xs px-3.5 py-2 rounded-full transition inline-flex items-center min-h-[44px]">
                     .tar.gz <span id="linux-targz-size" class="ml-1 opacity-75">(37.7M)</span>
                   </a>
                 </div>
               </div>
               <div class="pt-2.5 border-t border-cream-border flex items-center justify-between gap-2">
                 <div class="min-w-0">
-                  <span class="font-mono text-[10px] uppercase tracking-wider text-textMuted block">AppImage SHA-256</span>
-                  <code id="linux-appimage-sha" class="font-mono text-[11px] text-charcoal truncate block">66e71a5cc6e9c82be18fbbea9d5016746ebefd3bfcfd446c16649b7b201dbb39</code>
+                  <span class="font-mono text-[10px] uppercase tracking-wider text-textMuted block">AppImage
+                    SHA-256</span>
+                  <code id="linux-appimage-sha"
+                    class="font-mono text-[11px] text-charcoal truncate block">66e71a5cc6e9c82be18fbbea9d5016746ebefd3bfcfd446c16649b7b201dbb39</code>
                 </div>
-                <button type="button" class="btn-copy-code shrink-0 text-xs font-mono text-charcoal hover:text-accent-orange px-2.5 py-1.5 rounded-full border border-cream-border min-h-[36px]" data-copy-target="linux-appimage-sha" aria-label="Copy Linux AppImage SHA-256 checksum">
+                <button type="button"
+                  class="btn-copy-code shrink-0 text-xs font-mono text-charcoal hover:text-accent-orange px-2.5 py-1.5 rounded-full border border-cream-border min-h-[36px]"
+                  data-copy-target="linux-appimage-sha" aria-label="Copy Linux AppImage SHA-256 checksum">
                   <span class="copy-icon">copy</span>
                   <span class="check-icon hidden text-accent-orange font-medium">copied</span>
                 </button>
@@ -460,11 +547,16 @@
 
           <!-- Requirements & Release Notes Footnote -->
           <p class="font-mono text-xs text-[#54514A] dark:text-[#A8A49C] leading-relaxed">
-            <a id="release-notes-link" href="https://github.com/SubhamPro11/lockscreengtf/releases/tag/build-130" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:text-charcoal transition">Release notes (<span id="release-tag-label">build-130</span>)</a>
+            <a id="release-notes-link" href="https://github.com/SubhamPro11/lockscreengtf/releases/tag/build-130"
+              target="_blank" rel="noopener noreferrer"
+              class="underline underline-offset-2 hover:text-charcoal transition">Release notes (<span
+                id="release-tag-label">build-130</span>)</a>
             &middot;
-            <a href="#requirements" class="underline underline-offset-2 hover:text-charcoal transition">Windows requirements</a>
+            <a href="#requirements" class="underline underline-offset-2 hover:text-charcoal transition">Windows
+              requirements</a>
             &middot;
-            <a href="#linux-alpha" class="underline underline-offset-2 hover:text-charcoal transition">Linux alpha guide &rarr;</a>
+            <a href="#linux-alpha" class="underline underline-offset-2 hover:text-charcoal transition">Linux alpha guide
+              &rarr;</a>
           </p>
 
         </div>
@@ -473,11 +565,14 @@
         <div class="lg:col-span-5 flex flex-col items-center lg:items-end">
           <div class="w-full max-w-[540px] rounded-[24px] overflow-hidden shadow-2xl border border-black/5">
             <picture>
-              <source srcset="assets/lockscreen-preview.webp" type="image/webp"/>
-              <img src="assets/lockscreen-preview.png" alt="Windows 11 lock screen displaying dynamic animated wallpaper with clock at 9:41" class="w-full h-auto block select-none" width="540" height="380" loading="eager" fetchpriority="high"/>
+              <source srcset="assets/lockscreen-preview.webp" type="image/webp" />
+              <img src="assets/lockscreen-preview.png"
+                alt="Windows 11 lock screen displaying dynamic animated wallpaper with clock at 9:41"
+                class="w-full h-auto block select-none" width="540" height="380" loading="eager" fetchpriority="high" />
             </picture>
           </div>
-          <p class="font-mono text-[12px] text-[#54514A] dark:text-[#A8A49C] mt-4 self-start lg:self-start tracking-tight whitespace-nowrap sm:whitespace-normal lg:whitespace-nowrap">
+          <p
+            class="font-mono text-[12px] text-[#54514A] dark:text-[#A8A49C] mt-4 self-start lg:self-start tracking-tight whitespace-nowrap sm:whitespace-normal lg:whitespace-nowrap">
             Fig. 1 &mdash; what you see after Win + L, once &ldquo;Set lock screen&rdquo; has run.
           </p>
         </div>
@@ -488,20 +583,20 @@
     <!-- ==================== SECTION: HOW MEDIA REACHES THE LOCK SCREEN ==================== -->
     <section id="how-it-works" class="py-24 border-t border-cream-border">
       <div class="max-w-[1240px] mx-auto px-6 sm:px-8 lg:px-12">
-        
+
         <!-- Header Row -->
         <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6 mb-16">
           <h2 class="font-serif text-4xl sm:text-5xl text-charcoal font-normal leading-tight max-w-lg">
             How media reaches the lock screen
           </h2>
           <p class="font-sans text-base text-textMuted leading-relaxed max-w-xl">
-            Windows Settings has no animation options. When you press Set lock screen, LockscreenGif hands the frames to a small privileged helper. The helper writes them into the protected lock screen image cache in SystemData, which is why one elevation is needed. The main app never runs as admin and nothing stays running in the background.
+            Windows Settings has no animation options. When you press Set lock screen, LockscreenGif hands the frames to a small privileged helper. The helper writes them into the protected lock screen image cache in SystemData, which is why one elevation is needed. The main app never runs as admin. For lock screens, the helper exits as soon as the cache is written; only live desktop wallpapers keep a player process running while active.
           </p>
         </div>
 
         <!-- 4 Process Steps Grid -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-14 lg:divide-x lg:divide-cream-border">
-          
+
           <!-- Step 01 -->
           <div class="lg:pr-8">
             <div class="font-serif italic text-5xl text-accent-orange mb-4">01</div>
@@ -516,10 +611,12 @@
             <div class="font-serif italic text-5xl text-accent-orange mb-4">02</div>
             <div class="flex items-center gap-2 mb-3">
               <h3 class="font-sans font-medium text-xl text-charcoal">Edit</h3>
-              <span class="font-mono text-[11px] text-[#54514A] bg-cream-badge px-2 py-0.5 rounded font-normal">videos only</span>
+              <span class="font-mono text-[11px] text-[#54514A] bg-cream-badge px-2 py-0.5 rounded font-normal">videos
+                only</span>
             </div>
             <p class="font-sans text-sm text-textMuted leading-relaxed">
-              Trim the duration, cap the FPS and scale the resolution with FFmpeg. GIFs skip this editor and go straight through.
+              Trim the duration, cap the FPS and scale the resolution with FFmpeg. GIFs skip this editor and go straight
+              through.
             </p>
           </div>
 
@@ -549,7 +646,10 @@
             NOTE &middot; WINDOWS COMPOSITOR &amp; 25H2
           </p>
           <p class="font-sans text-sm text-charcoal leading-relaxed">
-            &ldquo;Applied&rdquo; only confirms the cache files were written to disk, not that the animation has started. Windows drives the lock screen through undocumented internals. On Windows 11 25H2 (build 26200+), an internal feature (ID 38943831) can stop GIFs from animating. LockscreenGif has a built-in toggle in Prerequisites and Settings that turns it off, followed by a system restart.
+            &ldquo;Applied&rdquo; only confirms the cache files were written to disk, not that the animation has
+            started. Windows drives the lock screen through undocumented internals. On Windows 11 25H2 (build 26200+),
+            an internal feature (ID 38943831) can stop GIFs from animating. LockscreenGif has a built-in toggle in
+            Prerequisites and Settings that turns it off, followed by a system restart.
           </p>
         </div>
 
@@ -559,67 +659,80 @@
     <!-- ==================== SECTION: REQUIREMENTS & VERIFICATION ==================== -->
     <section id="requirements" class="bg-charcoal text-cream py-24">
       <div class="max-w-[1240px] mx-auto px-6 sm:px-8 lg:px-12">
-        
+
         <!-- Header Row -->
         <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6 mb-16">
           <h2 class="font-serif text-4xl sm:text-5xl text-cream font-normal leading-tight">
             Requirements &amp; verification
           </h2>
           <p class="font-sans text-base text-textLightMuted leading-relaxed max-w-md">
-            Everything you need before installing, in one place. Check that your PC qualifies, then verify the release hash before you run anything.
+            Everything you need before installing, in one place. Check that your PC qualifies, then verify the release
+            hash before you run anything.
           </p>
         </div>
 
         <!-- 2 Column Layout (Left: Specs List, Right: 2 Download Cards) -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14">
-          
+
           <!-- Left Column (Specs) -->
           <div class="lg:col-span-7 flex flex-col justify-between">
             <div class="divide-y divide-charcoal-divider border-t border-b border-charcoal-divider">
-              
+
               <!-- Spec 1: Operating System -->
               <div class="py-5">
-                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">OPERATING SYSTEM</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">OPERATING
+                  SYSTEM</span>
                 <h3 class="font-sans text-xl text-cream font-medium mb-1">Windows 11 24H2+ (build 26100+)</h3>
                 <p class="font-sans text-sm text-textLightMuted">x64 only. ARM64 and 32-bit are not supported.</p>
               </div>
 
               <!-- Spec 2: Required Runtime -->
               <div class="py-5">
-                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">REQUIRED RUNTIME</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">REQUIRED
+                  RUNTIME</span>
                 <h3 class="font-sans text-xl text-cream font-medium mb-1">.NET 10 Desktop Runtime (x64)</h3>
                 <p class="font-sans text-sm text-textLightMuted">
                   The MSI installer does not bundle this runtime.
-                  <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0" target="_blank" rel="noopener noreferrer" class="underline hover:text-white transition">Download it from Microsoft &rarr;</a>
+                  <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0" target="_blank"
+                    rel="noopener noreferrer" class="underline hover:text-white transition">Download it from Microsoft
+                    &rarr;</a>
                 </p>
               </div>
 
               <!-- Spec 3: UI Framework -->
               <div class="py-5">
-                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">UI FRAMEWORK</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">UI
+                  FRAMEWORK</span>
                 <h3 class="font-sans text-xl text-cream font-medium mb-1">WinUI 3 &amp; Windows App SDK</h3>
-                <p class="font-sans text-sm text-textLightMuted">Fluent UI with an integrated video trimmer, diagnostics suite and settings manager.</p>
+                <p class="font-sans text-sm text-textLightMuted">Fluent UI with an integrated video trimmer, diagnostics
+                  suite and settings manager.</p>
               </div>
 
               <!-- Spec 4: Lock Screen Mode -->
               <div class="py-5">
-                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">LOCK SCREEN MODE</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">LOCK SCREEN
+                  MODE</span>
                 <h3 class="font-sans text-xl text-cream font-medium mb-1">Picture</h3>
-                <p class="font-sans text-sm text-textLightMuted">Set in Settings &gt; Personalization &gt; Lock screen. Windows Spotlight and Slideshow override the cache frames.</p>
+                <p class="font-sans text-sm text-textLightMuted">Set in Settings &gt; Personalization &gt; Lock screen.
+                  Windows Spotlight and Slideshow override the cache frames.</p>
               </div>
 
               <!-- Spec 5: Animation Effects -->
               <div class="py-5">
-                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">ANIMATION EFFECTS</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">ANIMATION
+                  EFFECTS</span>
                 <h3 class="font-sans text-xl text-cream font-medium mb-1">Must be switched on</h3>
-                <p class="font-sans text-sm text-textLightMuted">Settings &gt; Accessibility &gt; Visual effects. Required for the compositor to play animation.</p>
+                <p class="font-sans text-sm text-textLightMuted">Settings &gt; Accessibility &gt; Visual effects.
+                  Required for the compositor to play animation.</p>
               </div>
 
               <!-- Spec 6: User Permissions -->
               <div class="py-5">
-                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">USER PERMISSIONS</span>
+                <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-1">USER
+                  PERMISSIONS</span>
                 <h3 class="font-sans text-xl text-cream font-medium mb-1">Standard user + one-time UAC</h3>
-                <p class="font-sans text-sm text-textLightMuted">The app runs without admin rights. Only the privileged helper needs approval, once, to write system cache files.</p>
+                <p class="font-sans text-sm text-textLightMuted">The app runs without admin rights. Only the privileged
+                  helper needs approval, once, to write system cache files.</p>
               </div>
 
             </div>
@@ -627,19 +740,23 @@
 
           <!-- Right Column (2 Cards) -->
           <div class="lg:col-span-5 flex flex-col gap-6">
-            
+
             <!-- Card 1: Windows Installer (MSI) -->
             <div class="bg-charcoal-card border border-charcoal-border rounded-2xl p-7 flex flex-col justify-between">
               <div>
                 <div class="flex items-center justify-between mb-3">
                   <h3 class="font-serif text-2xl text-cream font-normal">Windows Installer (MSI)</h3>
-                  <span class="font-mono text-xs uppercase tracking-wider border border-accent-orange text-accent-orange px-2.5 py-0.5 rounded-full font-medium">RECOMMENDED</span>
+                  <span
+                    class="font-mono text-xs uppercase tracking-wider border border-accent-orange text-accent-orange px-2.5 py-0.5 rounded-full font-medium">RECOMMENDED</span>
                 </div>
                 <p class="font-sans text-sm text-textLightMuted leading-relaxed mb-6">
-                  Installs the app, registers the privileged helper, adds Start Menu shortcuts and a clean uninstaller in Windows Settings.
+                  Installs the app, registers the privileged helper, adds Start Menu shortcuts and a clean uninstaller
+                  in Windows Settings.
                 </p>
               </div>
-              <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x64.msi" id="req-btn-msi" class="bg-[#C93D1A] hover:bg-[#B03415] text-white text-sm font-sans font-medium px-6 py-3 rounded-full transition inline-block self-start shadow-sm">
+              <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x64.msi"
+                id="req-btn-msi"
+                class="bg-[#C93D1A] hover:bg-[#B03415] text-white text-sm font-sans font-medium px-6 py-3 rounded-full transition inline-block self-start shadow-sm">
                 Download MSI (x64)
               </a>
             </div>
@@ -649,13 +766,18 @@
               <div>
                 <div class="flex items-center justify-between mb-3">
                   <h3 class="font-serif text-2xl text-cream font-normal">Portable package (ZIP)</h3>
-                  <span class="font-mono text-xs uppercase tracking-wider border border-[#55524A] text-textLightMuted px-2.5 py-0.5 rounded-full font-medium">NO INSTALLER</span>
+                  <span
+                    class="font-mono text-xs uppercase tracking-wider border border-[#55524A] text-textLightMuted px-2.5 py-0.5 rounded-full font-medium">NO
+                    INSTALLER</span>
                 </div>
                 <p class="font-sans text-sm text-textLightMuted leading-relaxed mb-6">
-                  Extract anywhere and launch LockscreenGif.exe. The privileged helper asks for UAC elevation the first time you run it.
+                  Extract anywhere and launch LockscreenGif.exe. The privileged helper asks for UAC elevation the first
+                  time you run it.
                 </p>
               </div>
-              <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-win-x64.zip" id="req-btn-zip" class="border border-[#55524A] hover:bg-white/5 text-cream text-sm font-sans font-medium px-6 py-3 rounded-full transition inline-block self-start">
+              <a href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-win-x64.zip"
+                id="req-btn-zip"
+                class="border border-[#55524A] hover:bg-white/5 text-cream text-sm font-sans font-medium px-6 py-3 rounded-full transition inline-block self-start">
                 Portable ZIP
               </a>
             </div>
@@ -666,25 +788,34 @@
 
         <!-- Bottom 2 Cards (Verify Hash & SmartScreen Advisory) -->
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
-          
+
           <!-- Verify Hash Card -->
           <div class="bg-charcoal-card border border-charcoal-border rounded-2xl p-6">
             <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-xs uppercase tracking-wider text-textLightMuted">VERIFY THE SHA256 HASH &middot; POWERSHELL</span>
-              <button class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none" data-copy-target="cmd-hash" aria-label="Copy hash verification command">
+              <span class="font-mono text-xs uppercase tracking-wider text-textLightMuted">VERIFY THE SHA256 HASH
+                &middot; POWERSHELL</span>
+              <button
+                class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none"
+                data-copy-target="cmd-hash" aria-label="Copy hash verification command">
                 <span class="copy-icon">copy</span>
                 <span class="check-icon hidden text-accent-orange font-medium">copied</span>
               </button>
             </div>
-            <code id="cmd-hash" class="block font-mono text-sm text-cream bg-charcoal-code p-3 rounded-lg border border-charcoal-border overflow-x-auto selection:bg-accent-orange">Get-FileHash .\LockscreenGif-*-x64.msi -Algorithm SHA256</code>
-            <p class="font-sans text-xs text-textLightFaint mt-3">Compare the output with the SHA256SUMS file on the GitHub Releases page.</p>
+            <code id="cmd-hash"
+              class="block font-mono text-sm text-cream bg-charcoal-code p-3 rounded-lg border border-charcoal-border overflow-x-auto selection:bg-accent-orange">Get-FileHash .\LockscreenGif-*-x64.msi -Algorithm SHA256</code>
+            <p class="font-sans text-xs text-textLightFaint mt-3">Compare the output with the SHA256SUMS file on the
+              GitHub Releases page.</p>
           </div>
 
           <!-- SmartScreen Advisory Card -->
           <div class="bg-charcoal-card border border-accent-orange rounded-2xl p-6">
-            <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-2 font-medium">SMARTSCREEN MAY COMPLAIN</span>
+            <span
+              class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-2 font-medium">SMARTSCREEN
+              MAY COMPLAIN</span>
             <p class="font-sans text-sm text-textLightMuted leading-relaxed">
-              LockscreenGif is an independent open-source project with no paid signing certificate, so Windows SmartScreen may show an &ldquo;unrecognized app&rdquo; warning. If the hash matches, click More info, then Run anyway.
+              LockscreenGif is an independent open-source project with no paid signing certificate, so Windows
+              SmartScreen may show an &ldquo;unrecognized app&rdquo; warning. If the hash matches, click More info, then
+              Run anyway.
             </p>
           </div>
 
@@ -700,13 +831,15 @@
         <!-- Header Row -->
         <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6 mb-10">
           <div>
-            <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-3 font-medium">EXPERIMENTAL &middot; LINUX X64 ALPHA</span>
+            <span
+              class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-3 font-medium">EXPERIMENTAL
+              &middot; LINUX X64 ALPHA</span>
             <h2 class="font-serif text-4xl sm:text-5xl text-charcoal font-normal leading-tight">
               LockscreenGif for Linux (Alpha)
             </h2>
           </div>
           <p class="font-sans text-base text-textMuted leading-relaxed max-w-xl">
-            Self-contained x64 builds (<span id="linux-section-version" class="font-mono text-charcoal">v4.27.130</span>) packaged as AppImage, Debian <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">.deb</code>, and <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">.tar.gz</code>.
+            Linux alpha: live desktop wallpapers only. Lock screen animation is Windows-only. Self-contained x64 builds (<span id="linux-section-version" class="font-mono text-charcoal">v4.27.130</span>) packaged as AppImage, Debian <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">.deb</code>, and <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">.tar.gz</code>.
           </p>
         </div>
 
@@ -716,7 +849,10 @@
             ALPHA STATUS &middot; EXPECT ROUGH EDGES
           </p>
           <p class="font-sans text-sm text-charcoal leading-relaxed">
-            The Linux port is in early Alpha. Behaviour may vary across desktop environments and compositors, and updates may break configuration. Back up your existing wallpaper settings before testing, and report any issues on GitHub with the <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">linux-alpha</code> label.
+            The Linux port is in early Alpha. Behaviour may vary across desktop environments and compositors, and
+            updates may break configuration. Back up your existing wallpaper settings before testing, and report any
+            issues on GitHub with the <code
+              class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">linux-alpha</code> label.
           </p>
         </div>
 
@@ -727,16 +863,22 @@
             <div>
               <div class="flex items-center justify-between gap-2 mb-2">
                 <h3 class="font-serif text-2xl text-charcoal font-normal">AppImage</h3>
-                <span class="font-mono text-[11px] uppercase tracking-wider border border-charcoal text-charcoal px-2.5 py-0.5 rounded-full">PORTABLE</span>
+                <span
+                  class="font-mono text-[11px] uppercase tracking-wider border border-charcoal text-charcoal px-2.5 py-0.5 rounded-full">PORTABLE</span>
               </div>
-              <p class="font-sans text-sm text-textMuted mb-4">Single executable for x86_64 Linux. No root install required.</p>
+              <p class="font-sans text-sm text-textMuted mb-4">Single executable for x86_64 Linux. No root install
+                required.</p>
             </div>
             <div>
-              <a id="linux-card-appimage" href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x86_64.AppImage" class="bg-charcoal hover:bg-black text-white font-sans font-medium text-sm px-5 py-2.5 rounded-full transition inline-flex items-center gap-1.5 mb-3 min-h-[44px]">
-                Download AppImage <span class="font-mono text-xs opacity-80" id="linux-card-appimage-size">(35.3 MiB)</span>
+              <a id="linux-card-appimage"
+                href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-x86_64.AppImage"
+                class="bg-charcoal hover:bg-black text-white font-sans font-medium text-sm px-5 py-2.5 rounded-full transition inline-flex items-center gap-1.5 mb-3 min-h-[44px]">
+                Download AppImage <span class="font-mono text-xs opacity-80" id="linux-card-appimage-size">(35.3
+                  MiB)</span>
               </a>
               <div class="font-mono text-[11px] text-textMuted break-all">
-                SHA-256: <span id="linux-card-appimage-sha">66e71a5cc6e9c82be18fbbea9d5016746ebefd3bfcfd446c16649b7b201dbb39</span>
+                SHA-256: <span
+                  id="linux-card-appimage-sha">66e71a5cc6e9c82be18fbbea9d5016746ebefd3bfcfd446c16649b7b201dbb39</span>
               </div>
             </div>
           </div>
@@ -746,16 +888,22 @@
             <div>
               <div class="flex items-center justify-between gap-2 mb-2">
                 <h3 class="font-serif text-2xl text-charcoal font-normal">Debian / Ubuntu (.deb)</h3>
-                <span class="font-mono text-[11px] uppercase tracking-wider border border-cream-border text-textMuted px-2.5 py-0.5 rounded-full">AMD64</span>
+                <span
+                  class="font-mono text-[11px] uppercase tracking-wider border border-cream-border text-textMuted px-2.5 py-0.5 rounded-full">AMD64</span>
               </div>
-              <p class="font-sans text-sm text-textMuted mb-4">System package for Debian, Ubuntu, and derivatives via <code class="font-mono text-xs">apt</code>.</p>
+              <p class="font-sans text-sm text-textMuted mb-4">System package for Debian, Ubuntu, and derivatives via
+                <code class="font-mono text-xs">apt</code>.
+              </p>
             </div>
             <div>
-              <a id="linux-card-deb" href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-amd64.deb" class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-5 py-2.5 rounded-full transition inline-flex items-center gap-1.5 mb-3 min-h-[44px]">
+              <a id="linux-card-deb"
+                href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-amd64.deb"
+                class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-5 py-2.5 rounded-full transition inline-flex items-center gap-1.5 mb-3 min-h-[44px]">
                 Download .deb <span class="font-mono text-xs opacity-75" id="linux-card-deb-size">(30.7 MiB)</span>
               </a>
               <div class="font-mono text-[11px] text-textMuted break-all">
-                SHA-256: <span id="linux-card-deb-sha">89e2dec15790879fb154a77e25eca28817d453a2ab4320db8f589013e1243eb7</span>
+                SHA-256: <span
+                  id="linux-card-deb-sha">89e2dec15790879fb154a77e25eca28817d453a2ab4320db8f589013e1243eb7</span>
               </div>
             </div>
           </div>
@@ -765,32 +913,36 @@
             <div>
               <div class="flex items-center justify-between gap-2 mb-2">
                 <h3 class="font-serif text-2xl text-charcoal font-normal">Archive (.tar.gz)</h3>
-                <span class="font-mono text-[11px] uppercase tracking-wider border border-cream-border text-textMuted px-2.5 py-0.5 rounded-full">MANUAL</span>
+                <span
+                  class="font-mono text-[11px] uppercase tracking-wider border border-cream-border text-textMuted px-2.5 py-0.5 rounded-full">MANUAL</span>
               </div>
-              <p class="font-sans text-sm text-textMuted mb-4">Self-contained archive for any x64 distro or custom setup.</p>
+              <p class="font-sans text-sm text-textMuted mb-4">Self-contained archive for any x64 distro or custom
+                setup.</p>
             </div>
             <div>
-              <a id="linux-card-targz" href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-linux-x64.tar.gz" class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-5 py-2.5 rounded-full transition inline-flex items-center gap-1.5 mb-3 min-h-[44px]">
+              <a id="linux-card-targz"
+                href="https://github.com/SubhamPro11/lockscreengtf/releases/download/build-130/LockscreenGif-4.27.130-linux-x64.tar.gz"
+                class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-5 py-2.5 rounded-full transition inline-flex items-center gap-1.5 mb-3 min-h-[44px]">
                 Download .tar.gz <span class="font-mono text-xs opacity-75" id="linux-card-targz-size">(37.7 MiB)</span>
               </a>
               <div class="font-mono text-[11px] text-textMuted break-all">
-                SHA-256: <span id="linux-card-targz-sha">68759dd4ffcc3f69d30ab3b3f49ae40480f2ad487ef4d6a7ae1d71c2f78b0f8e</span>
+                SHA-256: <span
+                  id="linux-card-targz-sha">68759dd4ffcc3f69d30ab3b3f49ae40480f2ad487ef4d6a7ae1d71c2f78b0f8e</span>
               </div>
             </div>
           </div>
         </div>
 
         <!-- Feature Comparison & Requirements -->
-        <!-- TODO: Confirm [DISTROS_TESTED], [X11/WAYLAND], [DESKTOP_ENVIRONMENTS], [GPU/CODEC NOTES], [LINUX_FEATURES], [WINDOWS_ONLY_FEATURES], and [KNOWN_ISSUES] -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
           <div class="rounded-2xl border border-cream-border p-6 sm:p-7">
             <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-2">REQUIREMENTS &amp; PLATFORM SCOPE</span>
             <h3 class="font-serif text-2xl text-charcoal font-normal mb-4">What you need on Linux</h3>
             <ul class="space-y-3 font-sans text-sm text-textMuted leading-relaxed">
               <li><strong class="text-charcoal font-medium">Architecture:</strong> 64-bit x86_64 Linux (self-contained .NET runtime included).</li>
-              <li><strong class="text-charcoal font-medium">Wallpaper backends:</strong> Requires <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">mpv</code> plus <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">mpvpaper</code> (Wayland) or <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">xwinwrap</code> (X11), per release notes.</li>
-              <li><strong class="text-charcoal font-medium">Tested distros &amp; DEs:</strong> <em>TODO: Add verified tested distributions, desktop environments, and GPU/codec notes.</em></li>
-              <li><strong class="text-charcoal font-medium">Windows-only features:</strong> Native Windows 11 <code class="font-mono text-xs">SystemData</code> animated lock screen cache, 25H2 compositor toggle, and WinUI 3 Mica UI. <em>TODO: Confirm full Linux vs. Windows feature list.</em></li>
+              <li><strong class="text-charcoal font-medium">Wallpaper backends:</strong> Requires <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">mpv</code> plus <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">mpvpaper</code> (wlroots Wayland) or <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">xwinwrap</code> (X11). The <code class="font-mono text-xs">.deb</code> does not install these automatically.</li>
+              <li><strong class="text-charcoal font-medium">Tested distros:</strong> Not yet verified on a wide range of distros. Please tell us what you tried.</li>
+              <li><strong class="text-charcoal font-medium">Windows-only features:</strong> Animated lock screen (<code class="font-mono text-xs">SystemData</code> cache), 25H2 compositor toggle, system tray mode, and WinUI 3 / WebView2 / WASAPI audio-reactive wallpapers.</li>
             </ul>
           </div>
 
@@ -798,8 +950,8 @@
             <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-2">KNOWN ISSUES &amp; FEEDBACK</span>
             <h3 class="font-serif text-2xl text-charcoal font-normal mb-4">Before you test</h3>
             <ul class="space-y-3 font-sans text-sm text-textMuted leading-relaxed mb-5">
-              <li><strong class="text-charcoal font-medium">Known limitations:</strong> <em>TODO: List confirmed Linux alpha known issues and workarounds.</em></li>
-              <li><strong class="text-charcoal font-medium">Reporting bugs:</strong> Open an issue on GitHub with the <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">linux-alpha</code> label and include your distro, display server (X11/Wayland), and DE.</li>
+              <li><strong class="text-charcoal font-medium">Known issues:</strong> <a href="https://github.com/SubhamPro11/lockscreengtf/issues?q=is%3Aissue+label%3Alinux-alpha" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 text-charcoal hover:text-accent-orange">Known issues are tracked here on GitHub</a> under the <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">linux-alpha</code> label.</li>
+              <li><strong class="text-charcoal font-medium">Reporting bugs:</strong> Open an issue on GitHub with the <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">linux-alpha</code> label and include your distro, display server (<code class="font-mono text-xs">echo $XDG_SESSION_TYPE</code>), and desktop environment.</li>
             </ul>
             <a href="https://github.com/SubhamPro11/lockscreengtf/issues/new?labels=linux-alpha" target="_blank" rel="noopener noreferrer" class="border border-charcoal hover:bg-black/5 text-charcoal font-sans font-medium text-sm px-5 py-2.5 rounded-full transition inline-flex items-center gap-2 min-h-[44px]">
               Report a Linux Alpha issue &rarr;
@@ -811,8 +963,11 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
           <div class="bg-charcoal text-cream rounded-2xl p-6 border border-charcoal-divider">
             <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-xs uppercase tracking-wider text-textLightMuted">INSTALL &amp; VERIFY &middot; BASH</span>
-              <button type="button" class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none min-h-[36px]" data-copy-target="cmd-linux-install" aria-label="Copy Linux install commands">
+              <span class="font-mono text-xs uppercase tracking-wider text-textLightMuted">INSTALL &amp; VERIFY &middot;
+                BASH</span>
+              <button type="button"
+                class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none min-h-[36px]"
+                data-copy-target="cmd-linux-install" aria-label="Copy Linux install commands">
                 <span class="copy-icon">copy</span>
                 <span class="check-icon hidden text-accent-orange font-medium">copied</span>
               </button>
@@ -830,8 +985,11 @@ sudo apt install ./LockscreenGif-*-amd64.deb</code></pre>
 
           <div class="bg-charcoal text-cream rounded-2xl p-6 border border-charcoal-divider">
             <div class="flex items-center justify-between mb-3">
-              <span class="font-mono text-xs uppercase tracking-wider text-textLightMuted">UNINSTALL &middot; BASH</span>
-              <button type="button" class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none min-h-[36px]" data-copy-target="cmd-linux-uninstall" aria-label="Copy Linux uninstall commands">
+              <span class="font-mono text-xs uppercase tracking-wider text-textLightMuted">UNINSTALL &middot;
+                BASH</span>
+              <button type="button"
+                class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none min-h-[36px]"
+                data-copy-target="cmd-linux-uninstall" aria-label="Copy Linux uninstall commands">
                 <span class="copy-icon">copy</span>
                 <span class="check-icon hidden text-accent-orange font-medium">copied</span>
               </button>
@@ -841,7 +999,8 @@ sudo apt remove lockscreengif
 
 # If using AppImage or .tar.gz
 rm -rf LockscreenGif-*-x86_64.AppImage ./LockscreenGif-*-linux-x64</code></pre>
-            <p class="font-sans text-xs text-textLightMuted mt-4">AppImage and .tar.gz builds do not modify system directories outside your user config.</p>
+            <p class="font-sans text-xs text-textLightMuted mt-4">AppImage and .tar.gz builds do not modify system
+              directories outside your user config.</p>
           </div>
         </div>
 
@@ -852,7 +1011,7 @@ rm -rf LockscreenGif-*-x86_64.AppImage ./LockscreenGif-*-linux-x64</code></pre>
     <section id="troubleshooting" class="py-24">
       <div class="max-w-[1240px] mx-auto px-6 sm:px-8 lg:px-12">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
-          
+
           <!-- Left Column -->
           <div class="lg:col-span-4">
             <h2 class="font-serif text-4xl sm:text-5xl text-charcoal font-normal leading-tight">
@@ -865,29 +1024,35 @@ rm -rf LockscreenGif-*-x86_64.AppImage ./LockscreenGif-*-linux-x64</code></pre>
 
           <!-- Right Column (Accordion List) -->
           <div class="lg:col-span-8 divide-y divide-cream-border border-t border-b border-cream-border">
-            
+
             <!-- Question 1 (Open by default) -->
             <details class="group" open>
               <summary class="flex items-center justify-between py-6 cursor-pointer select-none">
-                <span class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
+                <span
+                  class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
                   Why is my lock screen still static, or not animating?
                 </span>
                 <span class="faq-icon text-2xl text-accent-orange font-serif flex-shrink-0"></span>
               </summary>
               <div class="pb-6 font-sans text-base text-textMuted leading-relaxed">
-                <p>Lock screen animation depends on the Windows compositor and your personalization settings. Check these three things:</p>
+                <p>Lock screen animation depends on the Windows compositor and your personalization settings. Check
+                  these three things:</p>
                 <div class="mt-4 space-y-3">
                   <div class="flex items-start gap-4">
                     <span class="font-serif italic text-2xl text-accent-orange leading-none pt-0.5">01</span>
-                    <p><strong class="font-medium text-charcoal">Lock screen mode.</strong> It must be set to Picture. Windows Spotlight and Slideshow override the custom cache frames.</p>
+                    <p><strong class="font-medium text-charcoal">Lock screen mode.</strong> It must be set to Picture.
+                      Windows Spotlight and Slideshow override the custom cache frames.</p>
                   </div>
                   <div class="flex items-start gap-4">
                     <span class="font-serif italic text-2xl text-accent-orange leading-none pt-0.5">02</span>
-                    <p><strong class="font-medium text-charcoal">Animation effects.</strong> Switch them on in Settings &gt; Accessibility &gt; Visual effects. When off, Windows suppresses all lock screen motion.</p>
+                    <p><strong class="font-medium text-charcoal">Animation effects.</strong> Switch them on in Settings
+                      &gt; Accessibility &gt; Visual effects. When off, Windows suppresses all lock screen motion.</p>
                   </div>
                   <div class="flex items-start gap-4">
                     <span class="font-serif italic text-2xl text-accent-orange leading-none pt-0.5">03</span>
-                    <p><strong class="font-medium text-charcoal">Windows 11 25H2 (build 26200+).</strong> An internal Microsoft feature (ID 38943831) can stop GIFs animating. Turn on the compatibility toggle in LockscreenGif Settings, then restart your PC.</p>
+                    <p><strong class="font-medium text-charcoal">Windows 11 25H2 (build 26200+).</strong> An internal
+                      Microsoft feature (ID 38943831) can stop GIFs animating. Turn on the compatibility toggle in
+                      LockscreenGif Settings, then restart your PC.</p>
                   </div>
                 </div>
               </div>
@@ -896,78 +1061,98 @@ rm -rf LockscreenGif-*-x86_64.AppImage ./LockscreenGif-*-linux-x64</code></pre>
             <!-- Question 2 -->
             <details class="group">
               <summary class="flex items-center justify-between py-6 cursor-pointer select-none">
-                <span class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
+                <span
+                  class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
                   Does LockscreenGif run constantly in the background?
                 </span>
                 <span class="faq-icon text-2xl text-accent-orange font-serif flex-shrink-0"></span>
               </summary>
               <div class="pb-6 font-sans text-base text-textMuted leading-relaxed">
-                <p>No. LockscreenGif runs only when configuring or changing your lock screen media. When you click Set lock screen, it writes the animation frames to the Windows system cache and immediately terminates. It does not run background daemons, system tray workers, or screen polling loops while your computer is unlocked.</p>
+                <p>It depends on which feature you use. Setting an animated lock screen runs a one-time helper that writes the frames to the Windows cache and exits&mdash;nothing stays running afterward. Live desktop wallpapers run a separate player process (with <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">mpv</code>) only while a wallpaper is active; stopping the wallpaper ends the player. If you enable <strong class="font-medium text-charcoal">Minimize to tray</strong> in Settings, closing the window keeps the app in the system tray&mdash;click <strong class="font-medium text-charcoal">Exit</strong> in the tray menu (or turn off the setting) to quit completely.</p>
               </div>
             </details>
 
             <!-- Question 3 -->
             <details class="group">
               <summary class="flex items-center justify-between py-6 cursor-pointer select-none">
-                <span class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
+                <span
+                  class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
                   Why does it ask for administrator privileges (UAC)?
                 </span>
                 <span class="faq-icon text-2xl text-accent-orange font-serif flex-shrink-0"></span>
               </summary>
               <div class="pb-6 font-sans text-base text-textMuted leading-relaxed">
-                <p>Windows stores lock screen image cache files inside a protected system directory (SystemData) that standard user accounts cannot modify. A small elevated helper service performs the disk write, allowing the primary desktop application to operate entirely unprivileged. Administrator approval (UAC) is needed once during helper setup.</p>
+                <p>Windows stores lock screen image cache files inside a protected system directory (SystemData) that
+                  standard user accounts cannot modify. A small elevated helper service performs the disk write,
+                  allowing the primary desktop application to operate entirely unprivileged. Administrator approval
+                  (UAC) is needed once during helper setup.</p>
               </div>
             </details>
 
             <!-- Question 4 -->
             <details class="group">
               <summary class="flex items-center justify-between py-6 cursor-pointer select-none">
-                <span class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
+                <span
+                  class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
                   What media formats work best?
                 </span>
                 <span class="faq-icon text-2xl text-accent-orange font-serif flex-shrink-0"></span>
               </summary>
               <div class="pb-6 font-sans text-base text-textMuted leading-relaxed">
-                <p>You can import animated GIFs or video files (.mp4, .webm, .avi, .mov, .mkv). Existing GIFs apply directly without re-encoding. Video files open the built-in editor powered by FFmpeg and Gifski to trim duration, set frame rate, and adjust resolution. Short seamless loops under 10 seconds work best to prevent excessive cache size.</p>
+                <p>You can import animated GIFs or video files (.mp4, .webm, .avi, .mov, .mkv). Existing GIFs apply
+                  directly without re-encoding. Video files open the built-in editor powered by FFmpeg and Gifski to
+                  trim duration, set frame rate, and adjust resolution. Short seamless loops under 10 seconds work best
+                  to prevent excessive cache size.</p>
               </div>
             </details>
 
             <!-- Question 5 -->
             <details class="group">
               <summary class="flex items-center justify-between py-6 cursor-pointer select-none">
-                <span class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
+                <span
+                  class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
                   Windows SmartScreen blocked the installer. How do I proceed?
                 </span>
                 <span class="faq-icon text-2xl text-accent-orange font-serif flex-shrink-0"></span>
               </summary>
               <div class="pb-6 font-sans text-base text-textMuted leading-relaxed">
-                <p>Because LockscreenGif is an independent open-source project without a paid corporate signing certificate, Windows SmartScreen flags newly published releases. Verify the installer's integrity by running <code class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">Get-FileHash .\LockscreenGif-*-x64.msi -Algorithm SHA256</code> and comparing the output with the SHA256SUMS file on GitHub Releases. Once verified, click More info &rarr; Run anyway.</p>
+                <p>Because LockscreenGif is an independent open-source project without a paid corporate signing
+                  certificate, Windows SmartScreen flags newly published releases. Verify the installer's integrity by
+                  running <code
+                    class="font-mono text-xs bg-cream-badge px-1.5 py-0.5 rounded text-charcoal">Get-FileHash .\LockscreenGif-*-x64.msi -Algorithm SHA256</code>
+                  and comparing the output with the SHA256SUMS file on GitHub Releases. Once verified, click More info
+                  &rarr; Run anyway.</p>
               </div>
             </details>
 
             <!-- Question 6 -->
             <details class="group">
               <summary class="flex items-center justify-between py-6 cursor-pointer select-none">
-                <span class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
+                <span
+                  class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
                   How do I run the built-in diagnostics or export an issue report?
                 </span>
                 <span class="faq-icon text-2xl text-accent-orange font-serif flex-shrink-0"></span>
               </summary>
               <div class="pb-6 font-sans text-base text-textMuted leading-relaxed">
-                <p>You can run system checks and export sanitized diagnostic logs directly from the app via the Diagnostics panel, or under Settings &gt; Logs &gt; Save logs as ZIP. The export strips sensitive machine details and creates a zip archive ready to attach to a GitHub issue.</p>
+                <p>You can run system checks and export a diagnostic ZIP via the Diagnostics panel, <strong class="font-medium text-charcoal">Settings &gt; Logs &gt; Save logs as ZIP</strong>, or <strong class="font-medium text-charcoal">Settings &gt; Report a problem</strong>. The export redacts paths, usernames, and machine names on a best-effort basis, but may still contain file names or paths&mdash;review it before sharing. GitHub issues are public: describe the problem in an issue and offer the ZIP on request rather than attaching it publicly.</p>
               </div>
             </details>
 
             <!-- Question 7 -->
             <details class="group">
               <summary class="flex items-center justify-between py-6 cursor-pointer select-none">
-                <span class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
+                <span
+                  class="font-sans font-medium text-lg sm:text-xl text-charcoal group-hover:text-accent-orange transition-colors pr-6">
                   How do I remove the animation and go back to my default lock screen?
                 </span>
                 <span class="faq-icon text-2xl text-accent-orange font-serif flex-shrink-0"></span>
               </summary>
               <div class="pb-6 font-sans text-base text-textMuted leading-relaxed">
-                <p>Open Windows Settings &gt; Personalization &gt; Lock screen and select any standard Windows wallpaper, picture, or Windows Spotlight. Alternatively, click Remove Animated Lockscreen inside the LockscreenGif application. Windows immediately replaces the cached animation frames with the standard static image.</p>
+                <p>Open Windows Settings &gt; Personalization &gt; Lock screen and select any standard Windows
+                  wallpaper, picture, or Windows Spotlight. Alternatively, click Remove Animated Lockscreen inside the
+                  LockscreenGif application. Windows immediately replaces the cached animation frames with the standard
+                  static image.</p>
               </div>
             </details>
 
@@ -980,38 +1165,52 @@ rm -rf LockscreenGif-*-x86_64.AppImage ./LockscreenGif-*-linux-x64</code></pre>
     <!-- ==================== SECTION: OPEN SOURCE & BUILD GUIDE ==================== -->
     <section id="opensource" class="py-24 border-t border-cream-border">
       <div class="max-w-[1240px] mx-auto px-6 sm:px-8 lg:px-12">
-        
+
         <!-- Header -->
-        <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-3 font-medium">OPEN SOURCE</span>
-        <h2 class="font-serif text-4xl sm:text-5xl text-charcoal font-normal leading-tight mb-3">Open source, credits &amp; build guide</h2>
-        <p class="font-sans text-base text-textMuted">MIT licensed. Developed and maintained by Subham Kumar (SubhamPro11).</p>
+        <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-3 font-medium">OPEN
+          SOURCE</span>
+        <h2 class="font-serif text-4xl sm:text-5xl text-charcoal font-normal leading-tight mb-3">Open source, credits
+          &amp; build guide</h2>
+        <p class="font-sans text-base text-textMuted">MIT licensed. Developed and maintained by Subham Kumar
+          (SubhamPro11).</p>
 
         <!-- 2 Column Layout (Left: Links, Right: Credits) -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mt-12 mb-12">
-          
+
           <!-- Left Links -->
-          <div class="lg:col-span-5 divide-y divide-cream-border border-t border-b border-cream-border flex flex-col justify-between">
-            
-            <a href="https://github.com/SubhamPro11/lockscreengtf" target="_blank" rel="noopener noreferrer" class="py-4 flex items-center justify-between group">
+          <div
+            class="lg:col-span-5 divide-y divide-cream-border border-t border-b border-cream-border flex flex-col justify-between">
+
+            <a href="https://github.com/SubhamPro11/lockscreengtf" target="_blank" rel="noopener noreferrer"
+              class="py-4 flex items-center justify-between group">
               <div>
-                <span class="font-mono text-xs text-textLightFaint block uppercase tracking-wider">MAIN REPOSITORY</span>
-                <span class="font-mono text-sm text-charcoal group-hover:text-accent-orange transition-colors">github.com/SubhamPro11/lockscreengtf</span>
+                <span class="font-mono text-xs text-textLightFaint block uppercase tracking-wider">MAIN
+                  REPOSITORY</span>
+                <span
+                  class="font-mono text-sm text-charcoal group-hover:text-accent-orange transition-colors">github.com/SubhamPro11/lockscreengtf</span>
               </div>
               <span class="text-sm text-textLightFaint group-hover:text-accent-orange transition-colors">↗</span>
             </a>
 
-            <a href="https://github.com/SubhamPro11/lockscreengtf/issues" target="_blank" rel="noopener noreferrer" class="py-4 flex items-center justify-between group">
+            <a href="https://github.com/SubhamPro11/lockscreengtf/issues" target="_blank" rel="noopener noreferrer"
+              class="py-4 flex items-center justify-between group">
               <div>
                 <span class="font-mono text-xs text-textLightFaint block uppercase tracking-wider">BUG TRACKER</span>
-                <span class="font-sans text-sm text-charcoal group-hover:text-accent-orange transition-colors font-medium">Report an issue on GitHub</span>
+                <span
+                  class="font-sans text-sm text-charcoal group-hover:text-accent-orange transition-colors font-medium">Report
+                  an issue on GitHub</span>
               </div>
               <span class="text-sm text-textLightFaint group-hover:text-accent-orange transition-colors">↗</span>
             </a>
 
-            <a href="https://github.com/SubhamPro11/lockscreengtf/blob/main/LICENSE.txt" target="_blank" rel="noopener noreferrer" class="py-4 flex items-center justify-between group">
+            <a href="https://github.com/SubhamPro11/lockscreengtf/blob/main/LICENSE.txt" target="_blank"
+              rel="noopener noreferrer" class="py-4 flex items-center justify-between group">
               <div>
-                <span class="font-mono text-xs text-textLightFaint block uppercase tracking-wider">SOFTWARE LICENSE</span>
-                <span class="font-sans text-sm text-charcoal group-hover:text-accent-orange transition-colors font-medium">MIT License terms</span>
+                <span class="font-mono text-xs text-textLightFaint block uppercase tracking-wider">SOFTWARE
+                  LICENSE</span>
+                <span
+                  class="font-sans text-sm text-charcoal group-hover:text-accent-orange transition-colors font-medium">MIT
+                  License terms</span>
               </div>
               <span class="text-sm text-textLightFaint group-hover:text-accent-orange transition-colors">↗</span>
             </a>
@@ -1020,30 +1219,35 @@ rm -rf LockscreenGif-*-x86_64.AppImage ./LockscreenGif-*-linux-x64</code></pre>
 
           <!-- Right Credits -->
           <div class="lg:col-span-7 divide-y divide-cream-border border-t border-b border-cream-border">
-            
+
             <div class="py-4">
               <h3 class="font-sans font-medium text-base text-charcoal">WinUI 3 &amp; Windows App SDK</h3>
-              <p class="font-sans text-sm text-textMuted mt-0.5">Native Windows 11 Fluent framework for hardware-accelerated rendering and modern desktop styling.</p>
+              <p class="font-sans text-sm text-textMuted mt-0.5">Native Windows 11 Fluent framework for
+                hardware-accelerated rendering and modern desktop styling.</p>
             </div>
 
             <div class="py-4">
               <h3 class="font-sans font-medium text-base text-charcoal">CommunityToolkit.Mvvm</h3>
-              <p class="font-sans text-sm text-textMuted mt-0.5">Type-safe, high-performance MVVM architecture with reactive bindings and messaging.</p>
+              <p class="font-sans text-sm text-textMuted mt-0.5">Type-safe, high-performance MVVM architecture with
+                reactive bindings and messaging.</p>
             </div>
 
             <div class="py-4">
               <h3 class="font-sans font-medium text-base text-charcoal">FFmpeg</h3>
-              <p class="font-sans text-sm text-textMuted mt-0.5">Video frame demuxing, timeline trimming and decoding for video inputs.</p>
+              <p class="font-sans text-sm text-textMuted mt-0.5">Video frame demuxing, timeline trimming and decoding
+                for video inputs.</p>
             </div>
 
             <div class="py-4">
               <h3 class="font-sans font-medium text-base text-charcoal">Gifski (Kornel Lesi&nacute;ski)</h3>
-              <p class="font-sans text-sm text-textMuted mt-0.5">GIF encoder with efficient colour palette quantization, temporal dithering and frame compression.</p>
+              <p class="font-sans text-sm text-textMuted mt-0.5">GIF encoder with efficient colour palette quantization,
+                temporal dithering and frame compression.</p>
             </div>
 
             <div class="py-4">
               <h3 class="font-sans font-medium text-base text-charcoal">Microsoft .NET 10</h3>
-              <p class="font-sans text-sm text-textMuted mt-0.5">The application runtime. Requires the .NET 10 Desktop Runtime (x64) on Windows 11.</p>
+              <p class="font-sans text-sm text-textMuted mt-0.5">The application runtime. Requires the .NET 10 Desktop
+                Runtime (x64) on Windows 11.</p>
             </div>
 
           </div>
@@ -1053,8 +1257,11 @@ rm -rf LockscreenGif-*-x86_64.AppImage ./LockscreenGif-*-linux-x64</code></pre>
         <!-- Build from Source Code Block Card -->
         <div class="bg-charcoal text-cream rounded-2xl p-7 sm:p-8 border border-charcoal-divider">
           <div class="flex items-center justify-between mb-4">
-            <span class="font-mono text-xs uppercase tracking-wider text-textLightMuted">BUILD FROM SOURCE &middot; POWERSHELL &middot; .NET 10 + WINUI 3</span>
-            <button id="btn-copy-build" class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none" data-copy-target="cmd-build" aria-label="Copy build commands">
+            <span class="font-mono text-xs uppercase tracking-wider text-textLightMuted">BUILD FROM SOURCE &middot;
+              POWERSHELL &middot; .NET 10 + WINUI 3</span>
+            <button id="btn-copy-build"
+              class="btn-copy-code text-xs font-mono text-textLightMuted hover:text-cream transition flex items-center gap-1.5 px-3 py-1 rounded-full border border-charcoal-border hover:border-accent-orange bg-charcoal-code/50 focus:outline-none"
+              data-copy-target="cmd-build" aria-label="Copy build commands">
               <span class="copy-icon">copy</span>
               <span class="check-icon hidden text-accent-orange font-medium">copied</span>
             </button>
@@ -1072,14 +1279,15 @@ dotnet build LockscreenGif.sln -c Release
 
 # 4. Publish the standalone desktop app
 dotnet publish LockscreenGif/LockscreenGif.csproj -c Release -p:PublishProfile=FolderProfile</code></pre>
-          <p class="font-sans text-xs text-textLightFaint mt-5">You need Windows 11 x64 (build 26100+), the .NET 10 SDK and Visual Studio 2022/2025 or the C# Dev Kit.</p>
+          <p class="font-sans text-xs text-textLightFaint mt-5">You need Windows 11 x64 (build 26100+), the .NET 10 SDK
+            and Visual Studio 2022/2025 or the C# Dev Kit.</p>
         </div>
 
         <!-- Privacy Note -->
         <div id="privacy" class="mt-8 rounded-2xl border border-cream-border bg-cream-callout/40 p-6 sm:p-7">
           <span class="font-mono text-xs uppercase tracking-wider text-accent-orange block mb-2 font-medium">PRIVACY</span>
           <p class="font-sans text-sm text-textMuted leading-relaxed">
-            This website sets no tracking cookies and runs no analytics scripts. The desktop app only records basic anonymous operational counts if telemetry is enabled (never file paths, media names, or personal identifiers), and you can switch it off anytime in <strong class="font-medium text-charcoal">Settings &gt; Share anonymous usage analytics</strong>. Diagnostic ZIP logs are only created when you explicitly export them.
+            This website sets no tracking cookies and runs no analytics scripts. In the Windows desktop app, usage analytics are enabled on first launch (sent to PostHog EU with a random installation ID; no file paths, media names, or log contents are collected) and can be switched off anytime in <strong class="font-medium text-charcoal">Settings &gt; Share anonymous usage analytics</strong>. Diagnostic and problem-report ZIPs are only created when you export them and are never uploaded automatically.
           </p>
         </div>
 
@@ -1090,25 +1298,33 @@ dotnet publish LockscreenGif/LockscreenGif.csproj -c Release -p:PublishProfile=F
 
   <!-- ==================== FOOTER ==================== -->
   <footer class="border-t border-cream-border py-12">
-    <div class="max-w-[1240px] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
-      
+    <div
+      class="max-w-[1240px] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+
       <!-- Brand & Legal -->
       <div class="max-w-xl">
         <div class="font-serif italic text-2xl text-charcoal font-normal mb-3">LockscreenGif</div>
         <p class="font-mono text-xs text-[#54514A] dark:text-[#A8A49C] leading-relaxed">
-          Open source software under the MIT License. Developed and maintained by Subham Kumar (SubhamPro11). Windows is a trademark of Microsoft Corporation. LockscreenGif is an independent open-source utility and is not affiliated with, endorsed by or sponsored by Microsoft.
+          Open source software under the MIT License. Developed and maintained by Subham Kumar (SubhamPro11). Windows is
+          a trademark of Microsoft Corporation. LockscreenGif is an independent open-source utility and is not
+          affiliated with, endorsed by or sponsored by Microsoft.
         </p>
       </div>
 
       <!-- Footer Navigation Links -->
       <div class="flex flex-wrap items-center gap-x-6 gap-y-3 font-sans text-sm text-charcoal">
-        <a href="https://github.com/SubhamPro11/lockscreengtf/releases" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors py-1">Releases</a>
-        <a href="https://github.com/SubhamPro11/lockscreengtf" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors py-1">Source</a>
+        <a href="https://github.com/SubhamPro11/lockscreengtf/releases" target="_blank" rel="noopener noreferrer"
+          class="hover:text-accent-orange transition-colors py-1">Releases</a>
+        <a href="https://github.com/SubhamPro11/lockscreengtf" target="_blank" rel="noopener noreferrer"
+          class="hover:text-accent-orange transition-colors py-1">Source</a>
         <a href="#linux-alpha" class="hover:text-accent-orange transition-colors py-1">Linux Alpha</a>
         <a href="#privacy" class="hover:text-accent-orange transition-colors py-1">Privacy</a>
-        <a href="https://github.com/SubhamPro11/lockscreengtf/issues" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors py-1">Report an issue</a>
-        <a href="https://github.com/SubhamPro11/lockscreengtf/blob/main/LICENSE.txt" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors py-1">MIT License</a>
-        <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0" target="_blank" rel="noopener noreferrer" class="hover:text-accent-orange transition-colors py-1">.NET 10 Runtime</a>
+        <a href="https://github.com/SubhamPro11/lockscreengtf/issues" target="_blank" rel="noopener noreferrer"
+          class="hover:text-accent-orange transition-colors py-1">Report an issue</a>
+        <a href="https://github.com/SubhamPro11/lockscreengtf/blob/main/LICENSE.txt" target="_blank"
+          rel="noopener noreferrer" class="hover:text-accent-orange transition-colors py-1">MIT License</a>
+        <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0" target="_blank" rel="noopener noreferrer"
+          class="hover:text-accent-orange transition-colors py-1">.NET 10 Runtime</a>
       </div>
 
     </div>
@@ -1117,4 +1333,5 @@ dotnet publish LockscreenGif/LockscreenGif.csproj -c Release -p:PublishProfile=F
   <!-- Scripts -->
   <script src="js/main.js"></script>
 </body>
+
 </html>

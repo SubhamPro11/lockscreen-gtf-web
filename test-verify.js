@@ -13,10 +13,13 @@ assert(html.includes('Diagnostics panel'), 'index.html missing diagnostics workf
 assert(html.includes('btn-copy-build'), 'index.html missing build copy button');
 
 // Nav anchor targets exist
-const navTargets = ['how-it-works', 'requirements', 'troubleshooting', 'opensource'];
+const navTargets = ['how-it-works', 'requirements', 'linux-alpha', 'troubleshooting', 'opensource', 'privacy'];
 navTargets.forEach(target => {
   assert(html.includes(`id="${target}"`), `Target id="${target}" not found in index.html`);
 });
+
+assert(html.includes('linux-alpha'), 'index.html missing linux-alpha reference');
+assert(html.includes('css/tailwind.css'), 'index.html missing static tailwind.css');
 
 // Copy button targets exist
 const copyTargetMatches = [...html.matchAll(/data-copy-target="([^"]+)"/g)];
@@ -41,5 +44,7 @@ assert(readme.includes('CommunityToolkit.Mvvm'), 'README.md missing CommunityToo
 
 // 4. Verify local assets
 assert(fs.existsSync('assets/overhead-desk-workstation.jpg'), 'Missing overhead-desk-workstation.jpg asset');
+assert(fs.existsSync('assets/lockscreen-preview.webp'), 'Missing lockscreen-preview.webp asset');
+assert(fs.existsSync('css/tailwind.css'), 'Missing compiled css/tailwind.css');
 
 console.log('ALL CHECKS PASSED!');

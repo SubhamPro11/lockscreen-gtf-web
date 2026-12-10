@@ -4,6 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileNav();
   initActiveNavObserver();
   initCopyCommand();
+  initOsDetection();
   fetchLiveReleaseData();
 });
 
@@ -162,36 +163,158 @@ function initCopyCommand() {
   });
 }
 
+function initOsDetection() {
+  const note = document.getElementById('os-detection-note');
+  const winCard = document.getElementById('hero-win-card');
+  const linuxCard = document.getElementById('hero-linux-card');
+  if (!note) return;
+
+  try {
+    const platform = (navigator.userAgentData?.platform || navigator.platform || '').toLowerCase();
+    const ua = (navigator.userAgent || '').toLowerCase();
+    const isMobile = /android|iphone|ipad|ipod|mobile/.test(ua) || navigator.userAgentData?.mobile;
+
+    if (isMobile) {
+      note.textContent = 'Viewing on a mobile device — open this page on your Windows 11 or Linux PC to download.';
+      note.classList.remove('hidden');
+      return;
+    }
+
+    if (platform.includes('linux') || ua.includes('linux')) {
+      note.textContent = "You're on Linux: the experimental Alpha build is highlighted below.";
+      note.classList.remove('hidden');
+      if (linuxCard) linuxCard.classList.add('ring-2', 'ring-accent-orange');
+      return;
+    }
+
+    if (platform.includes('win') || ua.includes('windows')) {
+      note.textContent = 'Windows detected: the Windows 11 MSI installer (x64) is recommended.';
+      note.classList.remove('hidden');
+      if (winCard) winCard.classList.add('ring-2', 'ring-accent-orange');
+      return;
+    }
+  } catch (_) {}
+}
+
 function isSafeReleaseUrl(url) {
   try {
     const parsed = new URL(url);
-    return parsed.protocol === 'https:' && 
+    return parsed.protocol === 'https:' &&
       (parsed.hostname === 'github.com' || parsed.hostname.endsWith('.github.com') || parsed.hostname === 'objects.githubusercontent.com');
   } catch {
     return false;
   }
 }
 
+function formatMiB(bytes) {
+  if (!bytes || typeof bytes !== 'number') return '';
+  return `(${(bytes / (1024 * 1024)).toFixed(1)} MiB)`;
+}
+
+function parseSha256Sums(text) {
+  const map = {};
+  if (!text) return map;
+  for (const line of text.split(/\r?\n/)) {
+    const match = line.trim().match(/^([a-fA-F0-9]{64})\s+\*?(.+)$/);
+    if (match) map[match[2].trim()] = match[1].toLowerCase();
+  }
+  return map;
+}
+
+function extractVersion(tagOrName) {
+  const m = (tagOrName || '').match(/(\d+\.\d+\.\d+)/);
+  return m ? `v${m[1]}` : tagOrName;
+}
+
 async function fetchLiveReleaseData() {
   try {
-    const res = await fetch('https://api.github.com/repos/SubhamPro11/lockscreengtf/releases/latest');
+    // Use /releases (not /releases/latest) so prereleases such as alpha builds are included
+    const res = await fetch('https://api.github.com/repos/SubhamPro11/lockscreengtf/releases?per_page=15');
     if (!res.ok) return;
-    const release = await res.json();
-    if (!release?.assets) return;
+    const releases = await res.json();
+    if (!Array.isArray(releases) || !releases.length) return;
 
-    const msi = release.assets.find(a => a.name.endsWith('.msi'))?.browser_download_url;
-    if (msi && isSafeReleaseUrl(msi)) {
-      ['hero-btn-download', 'nav-download-btn', 'req-btn-msi'].forEach(id => {
-        const el = document.getElementById(id);
-        if (el) el.href = msi;
-      });
+    const winRelease = releases.find(r => !r.draft && r.assets?.some(a => a.name.endsWith('.msi')));
+    const linuxRelease = releases.find(r => !r.draft && r.assets?.some(a => a.name.endsWith('.AppImage') || a.name.endsWith('.deb')));
+
+    if (winRelease) {
+      const msiAsset = winRelease.assets.find(a => a.name.endsWith('.msi'));
+      const zipAsset = winRelease.assets.find(a => a.name.endsWith('-win-x64.zip') || (a.name.endsWith('.zip') && !a.name.includes('linux')));
+      if (msiAsset && isSafeReleaseUrl(msiAsset.browser_download_url)) {
+        ['hero-btn-download', 'nav-download-btn', 'mobile-download-btn', 'req-btn-msi'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.href = msiAsset.browser_download_url;
+        });
+        const sizeEl = document.getElementById('win-msi-size');
+        if (sizeEl && msiAsset.size) sizeEl.textContent = formatMiB(msiAsset.size);
+      }
+      if (zipAsset && isSafeReleaseUrl(zipAsset.browser_download_url)) {
+        ['hero-btn-zip', 'req-btn-zip'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.href = zipAsset.browser_download_url;
+        });
+        const sizeEl = document.getElementById('win-zip-size');
+        if (sizeEl && zipAsset.size) sizeEl.textContent = formatMiB(zipAsset.size);
+      }
+      const winVer = document.getElementById('win-version-badge');
+      if (winVer) winVer.textContent = extractVersion(winRelease.name || winRelease.tag_name);
+
+      const sumsAsset = winRelease.assets.find(a => a.name === 'SHA256SUMS');
+      if (winRelease.tag_name !== 'build-130' && sumsAsset && isSafeReleaseUrl(sumsAsset.browser_download_url)) {
+        const el = document.getElementById('win-msi-sha');
+        if (el) el.textContent = 'Verify via SHA256SUMS on GitHub Releases';
+      }
     }
-    const zip = release.assets.find(a => a.name.endsWith('.zip'))?.browser_download_url;
-    if (zip && isSafeReleaseUrl(zip)) {
-      ['hero-btn-zip', 'req-btn-zip'].forEach(id => {
+
+    if (linuxRelease) {
+      const appImage = linuxRelease.assets.find(a => a.name.endsWith('.AppImage'));
+      const deb = linuxRelease.assets.find(a => a.name.endsWith('.deb'));
+      const targz = linuxRelease.assets.find(a => a.name.endsWith('.tar.gz'));
+
+      if (appImage && isSafeReleaseUrl(appImage.browser_download_url)) {
+        ['hero-btn-appimage', 'linux-card-appimage'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.href = appImage.browser_download_url;
+        });
+        ['linux-appimage-size', 'linux-card-appimage-size'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el && appImage.size) el.textContent = formatMiB(appImage.size);
+        });
+      }
+      if (deb && isSafeReleaseUrl(deb.browser_download_url)) {
+        ['hero-btn-deb', 'linux-card-deb'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.href = deb.browser_download_url;
+        });
+        const cardSize = document.getElementById('linux-card-deb-size');
+        if (cardSize && deb.size) cardSize.textContent = formatMiB(deb.size);
+      }
+      if (targz && isSafeReleaseUrl(targz.browser_download_url)) {
+        ['hero-btn-targz', 'linux-card-targz'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.href = targz.browser_download_url;
+        });
+        const cardSize = document.getElementById('linux-card-targz-size');
+        if (cardSize && targz.size) cardSize.textContent = formatMiB(targz.size);
+      }
+
+      const ver = extractVersion(linuxRelease.name || linuxRelease.tag_name);
+      ['linux-version-badge', 'linux-section-version'].forEach(id => {
         const el = document.getElementById(id);
-        if (el) el.href = zip;
+        if (el) el.textContent = ver;
       });
+      const notesLink = document.getElementById('release-notes-link');
+      const tagLabel = document.getElementById('release-tag-label');
+      if (notesLink && isSafeReleaseUrl(linuxRelease.html_url)) notesLink.href = linuxRelease.html_url;
+      if (tagLabel) tagLabel.textContent = linuxRelease.tag_name;
+
+      const sumsAsset = linuxRelease.assets.find(a => a.name === 'SHA256SUMS');
+      if (linuxRelease.tag_name !== 'build-130' && sumsAsset && isSafeReleaseUrl(sumsAsset.browser_download_url)) {
+        ['linux-appimage-sha', 'linux-card-appimage-sha', 'linux-card-deb-sha', 'linux-card-targz-sha'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = 'Verify via SHA256SUMS on GitHub Releases';
+        });
+      }
     }
   } catch (_) {}
 }

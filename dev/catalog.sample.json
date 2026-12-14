@@ -1,0 +1,1504 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T10:00:00Z",
+  "minAppVersion": "4.27.130",
+  "featureEnabled": true,
+  "items": [
+    {
+      "id": "sample-loop-01",
+      "title": "Warm Brass Pendulum",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Abstract",
+      "tags": [
+        "dark",
+        "calm"
+      ],
+      "durationSeconds": 5,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-12-13",
+      "status": "available",
+      "featured": true,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-01.svg",
+        "sha256": "9570cfc5f0bcd7c94ee8511ed28924935401720f11232deb8defbf83c6e7f2ce"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 4310000,
+          "sha256": "52f7eeddb2df85622eb151e92d29882bfd4807227841b7cd38f7c421505b7ec0",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-01-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 8040000,
+          "sha256": "6bbbc7b4366bcf7eacc95b11c162ba8e767b758de3622139442b5c067bc9c299",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-01-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-01.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 392000
+      }
+    },
+    {
+      "id": "sample-loop-02",
+      "title": "Very Long Atmospheric Dusk Over Alpine Mountain Ridge With Drifting Volumetric Clouds And Subtle Brass Light Reflections",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Nature",
+      "tags": [
+        "warm",
+        "minimal"
+      ],
+      "durationSeconds": 6,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-12-12",
+      "status": "available",
+      "featured": true,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-02.svg",
+        "sha256": "baf9948cfb7b714fdd24a4b56a8b4da70373b618a39a907379a04d14addc0882"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 4420000,
+          "sha256": "235e0c51fd66c7cb9e3f10120a704d83c5c801aece467985d549c17e8e74eec2",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-02-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 8180000,
+          "sha256": "daf544458c944bcc15267d10ccad9101f908a6a5cb4c59e3131e31a1a70f0413",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-02-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-02.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 404000
+      }
+    },
+    {
+      "id": "sample-loop-03",
+      "title": "東京の夜景 · Kyoto Rain Loop (日本語)",
+      "author": "SubhamPro11",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Minimal",
+      "tags": [
+        "4k",
+        "neon"
+      ],
+      "durationSeconds": 7,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-12-11",
+      "status": "available",
+      "featured": true,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-03.svg",
+        "sha256": "0fadfcf453bd636fca32f680907ccffd577829efc9bab31d07faedec75ed7985"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 4530000,
+          "sha256": "6381c6b642bfb8319dde05e8d55d7726d1ad609bf08d7c225b716dfac74ff5f4",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-03-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 8320000,
+          "sha256": "db814419ed0cdf01ebab3b03d323834953c5176f7573064f5f5cea489f4f79b9",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-03-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-03.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 416000
+      }
+    },
+    {
+      "id": "sample-loop-04",
+      "title": "Ambient Loop 04",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Sci-Fi",
+      "tags": [
+        "calm",
+        "rain"
+      ],
+      "durationSeconds": 8,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-12-10",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-04.svg",
+        "sha256": "0ece040a50ad723fafaf3545b96a46be7ae66acc79792df7da6374dd7a798e69"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 4640000,
+          "sha256": "2f293ba1c2ee94007be7c05aa638c2ed2d8d4428a278d382d8a78dda556a8559",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-04-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 8460000,
+          "sha256": "71fb1758e0c1acfe9fa8c70be66acb42248ddaca94dee858abbe30f16b927f27",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-04-1080p.gif"
+        }
+      ]
+    },
+    {
+      "id": "sample-loop-05",
+      "title": "Ambient Loop 05",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Architecture",
+      "tags": [
+        "minimal",
+        "geometric"
+      ],
+      "durationSeconds": 9,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-12-09",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-05.svg",
+        "sha256": "47286f192f75aea420f2380721f0ee884e0c111a37b96df062c5969269c6cbd1"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 4750000,
+          "sha256": "32f255b19ca5417ee24312e46c903e47c1308046724b3472c8bbe2a1cbb16cf1",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-05-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 8600000,
+          "sha256": "a9b1915ae458021ac2c64c2d043ab5016372df1bf32049ac405c0563f88855f6",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-05-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-05.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 440000
+      }
+    },
+    {
+      "id": "sample-loop-06",
+      "title": "Ambient Loop 06",
+      "author": "SubhamPro11",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Abstract",
+      "tags": [
+        "neon",
+        "grain"
+      ],
+      "durationSeconds": 10,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-12-08",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-06.svg",
+        "sha256": "ca8b81b4ae3dc58ecd01ae387addcf0275c54a74b49efc4f5c94d472ddeb825a"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 4860000,
+          "sha256": "3a4f22e18dc829fc45ba63f890a0454e04d98054a524afa17694cf6d1b413a08",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-06-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 8740000,
+          "sha256": "cba5cc1a0184c35903137aa163e84c6f24ce62a3e259c3e1c72e409900de29f6",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-06-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-06.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 452000
+      }
+    },
+    {
+      "id": "sample-loop-07",
+      "title": "Ambient Loop 07",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Nature",
+      "tags": [
+        "rain",
+        "loop"
+      ],
+      "durationSeconds": 4,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-08",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-07.svg",
+        "sha256": "33be53d8ecd1af6e0daa996a62ff8d0b1f93578279b71b240a67c8f7895d8d6c"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 4970000,
+          "sha256": "3c8e0962c046d2a34ce77409a2be730013f736d079fd8292577766bc734a69b8",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-07-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 8880000,
+          "sha256": "b82e97dc93998fea266dbb5f5e4d30bca0c6706b54df01bbaeaf5f1e83b76376",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-07-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-07.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 464000
+      }
+    },
+    {
+      "id": "sample-loop-08",
+      "title": "Ambient Loop 08",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Minimal",
+      "tags": [
+        "geometric",
+        "dark"
+      ],
+      "durationSeconds": 5,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-09",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-08.svg",
+        "sha256": "ffbf92800775bd2595c9ef0363cc49351faedbfa5438f2cb3143a8ddf537b557"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 5080000,
+          "sha256": "be3adeb833a2ef870c818f9f3a032c23c807facf3f5383720b569322071577a6",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-08-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 9020000,
+          "sha256": "5a87169c60de0525a8885e4c5951b64196cf78d5b9394b7e3be860cfb53be846",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-08-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-08.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 476000
+      }
+    },
+    {
+      "id": "sample-loop-09",
+      "title": "Ambient Loop 09",
+      "author": "SubhamPro11",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Sci-Fi",
+      "tags": [
+        "grain",
+        "warm"
+      ],
+      "durationSeconds": 6,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-10",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-09.svg",
+        "sha256": "7f8cbe0de848050ed8b408563111fdfa0333db6dd282185fd270654513a8dd80"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 5190000,
+          "sha256": "79834b82dd8f164927958a95bf1a05afb6813cb95a80d94d2fa0fd8be43cffa3",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-09-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 9160000,
+          "sha256": "be7942a2bb9fe6743cbb18963667932132e972280c63f2376f033ca56f2c5a72",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-09-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-09.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 488000
+      }
+    },
+    {
+      "id": "sample-loop-10",
+      "title": "Ambient Loop 10",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Architecture",
+      "tags": [
+        "loop",
+        "4k"
+      ],
+      "durationSeconds": 7,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-11",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-10.svg",
+        "sha256": "b5057c4bb8175149805f31734b993bab6d70925b6a67f47f3905dfdef1c03c89"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 5300000,
+          "sha256": "e645169bf948adb07c7ec8f0a7f96ab8c4e16addf8a8ef192661600f1e7d7a49",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-10-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 9300000,
+          "sha256": "6073b85065840f6e2f7bbea74da264ebb1dca262ab63f9e3205d150ee813be56",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-10-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-10.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 500000
+      }
+    },
+    {
+      "id": "sample-loop-11",
+      "title": "Ambient Loop 11",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Abstract",
+      "tags": [
+        "dark",
+        "calm"
+      ],
+      "durationSeconds": 8,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-12",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-11.svg",
+        "sha256": "380061d4c426e7c8d7e4ee2101ad907f0050a33e7bec3ae1142c38533d328047"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 5410000,
+          "sha256": "6f0f609079d3c28bcbf823f2e8a77c98b31a942fba9b04b345e16875352b7a4b",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-11-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 9440000,
+          "sha256": "0f6eea9d9e44111d193926ac3168a56d5abfaab33cf7135a5a42890cb356f8f8",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-11-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-11.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 512000
+      }
+    },
+    {
+      "id": "sample-loop-12",
+      "title": "Ambient Loop 12",
+      "author": "SubhamPro11",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Nature",
+      "tags": [
+        "warm",
+        "minimal"
+      ],
+      "durationSeconds": 9,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-13",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-12.svg",
+        "sha256": "62a189fa24ffab7d60ea6bba70897780931da6925a0e85d726ef328bc6c50329"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 5520000,
+          "sha256": "d202a94324f58871db129bb4fd556f31a36a4f7e288be1796c7775af25a5dc63",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-12-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 9580000,
+          "sha256": "b399a195189801ef80e878adffb20fe6c04ef520723be34873a9ba10bd8bfbb0",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-12-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-12.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 524000
+      }
+    },
+    {
+      "id": "sample-loop-13",
+      "title": "Ambient Loop 13",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Minimal",
+      "tags": [
+        "4k",
+        "neon"
+      ],
+      "durationSeconds": 10,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-14",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-13.svg",
+        "sha256": "a12f4e160a50f533da2631d6ea3dfda42845f66f1d5eba672cb600d730c24aa7"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 5630000,
+          "sha256": "282b6fac2bf57ba0af512af2ad0c580d6030c150616e7b3722bbcf32ecaa2a21",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-13-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 9720000,
+          "sha256": "7996ba9c79e578da98edc1e2e0f2853ef64a8ec4459e20a551c5d8c67e9a9090",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-13-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-13.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 536000
+      }
+    },
+    {
+      "id": "sample-loop-14",
+      "title": "Ambient Loop 14",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Sci-Fi",
+      "tags": [
+        "calm",
+        "rain"
+      ],
+      "durationSeconds": 4,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-15",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-14.svg",
+        "sha256": "5e424cfcd0d7233391640cd45402b3868fe5e8a1b9966ec14906d12034251b25"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 5740000,
+          "sha256": "aabd60dced080705f5d3b5936d77e2678d39427df3e2a1734a24068c75372e93",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-14-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 9860000,
+          "sha256": "18b0c582a1bfaec9c03fc8d08675b98ae7ce01fad03d67b6e0ee70bdfb8f3d69",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-14-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-14.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 548000
+      }
+    },
+    {
+      "id": "sample-loop-15",
+      "title": "Ambient Loop 15",
+      "author": "SubhamPro11",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Architecture",
+      "tags": [
+        "minimal",
+        "geometric"
+      ],
+      "durationSeconds": 5,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-16",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-15.svg",
+        "sha256": "78abb5eeffe9f99fb0dcaa205914354f0c37980cc4dc2168e860fe59f2b86372"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 5850000,
+          "sha256": "3204c4fb05e07481c4e1060e62289063ad98e60c3a86f8ba4bcbf866547c4f07",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-15-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 10000000,
+          "sha256": "ba00000cbe23d42dd0013b727f4ffb895eb25b6f206d72bbb1dec54fb07cdbf2",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-15-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-15.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 560000
+      }
+    },
+    {
+      "id": "sample-loop-16",
+      "title": "Ambient Loop 16",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Abstract",
+      "tags": [
+        "neon",
+        "grain"
+      ],
+      "durationSeconds": 6,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-17",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-16.svg",
+        "sha256": "5151ee873f5b95b8649475effb956e564010a2544edadd5dd47e9e7751290900"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 5960000,
+          "sha256": "dbe997736f646c8f100259538233b6fa0a13105e8650e51b35fcbeb846580ba1",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-16-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 10140000,
+          "sha256": "893d5ce8e84aa480793181ee222cfbb818fdf8b2fb2ef010b4b907d090bd749b",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-16-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-16.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 572000
+      }
+    },
+    {
+      "id": "sample-loop-17",
+      "title": "Ambient Loop 17",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Nature",
+      "tags": [
+        "rain",
+        "loop"
+      ],
+      "durationSeconds": 7,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-18",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-17.svg",
+        "sha256": "3c3190b20daad947180cd4bbd94a6e18fab0e9a1fee79c229b2cbb6ce66c3ec5"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 6070000,
+          "sha256": "754302ecb35abce5d550c6c25a00b446803b9a0454ee5b7f34005f4a12cb5a00",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-17-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 10280000,
+          "sha256": "540d4c92282f3684745ef3e6dba4b6b1fe1ca3c690ad5e325d2acbc9f8206fae",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-17-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-17.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 584000
+      }
+    },
+    {
+      "id": "sample-loop-18",
+      "title": "Ambient Loop 18",
+      "author": "SubhamPro11",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Minimal",
+      "tags": [
+        "geometric",
+        "dark"
+      ],
+      "durationSeconds": 8,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-19",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-18.svg",
+        "sha256": "f2284e9a29420d9940075a6d17d9226c215f64ac3059cd56f92969cb4063b3dd"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 6180000,
+          "sha256": "df5078520529c85e2532e79fee634f0f2170f0ab5f071c48aa18072364c7ff9e",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-18-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 10420000,
+          "sha256": "caa68261cca0d555529a791d8e74d508b2a800f0ee58d286e2580045697f56d1",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-18-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-18.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 596000
+      }
+    },
+    {
+      "id": "sample-loop-19",
+      "title": "Ambient Loop 19",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Sci-Fi",
+      "tags": [
+        "grain",
+        "warm"
+      ],
+      "durationSeconds": 9,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-20",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-19.svg",
+        "sha256": "0f3c01ac34e7a3a12350a4aa8eb5ed0d7689b01ee48e1680ede95281a0b76843"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 6290000,
+          "sha256": "cc49ae7d085c7f950d19c25cdaabb048b209e0261f9a0615c74121014e9cdde1",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-19-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 10560000,
+          "sha256": "27baa411c425f033341394d4cd723a60ceda87136cb1ee549da1622d8490e731",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-19-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-19.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 608000
+      }
+    },
+    {
+      "id": "sample-loop-20",
+      "title": "Ambient Loop 20",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Architecture",
+      "tags": [
+        "loop",
+        "4k"
+      ],
+      "durationSeconds": 10,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-01",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-20.svg",
+        "sha256": "76bd1823d6164903663fbcb5209cbe28be89370fa622de4a04557cf085bdee2e"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 6400000,
+          "sha256": "ae9e788ca36d71de01e39176776c0d50ddf7c147df5384d5f36b16f51d4794d6",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-20-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 10700000,
+          "sha256": "3e394980c794416c059ed4171688c689bb012e83315ce6e74eb1be5ce74ef479",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-20-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-20.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 620000
+      }
+    },
+    {
+      "id": "sample-loop-21",
+      "title": "Ambient Loop 21",
+      "author": "SubhamPro11",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Abstract",
+      "tags": [
+        "dark",
+        "calm"
+      ],
+      "durationSeconds": 4,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-02",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-21.svg",
+        "sha256": "cd60b9e7374d6ef9eb3ca81ee2b5575f512e35c1ff8f6694ac7d658d55033805"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 6510000,
+          "sha256": "150c28f879f04225d2a7440a1c269e039015204183d1bb89d6bac6e45f08c83a",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-21-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 10840000,
+          "sha256": "1544d829d0ad88f6e26d8ca93b17e64e00c7ba108de730df0e34dd05971b6dfd",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-21-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-21.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 632000
+      }
+    },
+    {
+      "id": "sample-loop-22",
+      "title": "Ambient Loop 22",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Nature",
+      "tags": [
+        "warm",
+        "minimal"
+      ],
+      "durationSeconds": 5,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-03",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-22.svg",
+        "sha256": "ea2229d60f0052966574fef50ec540b6088b33061a53527ec653b8fa42603175"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 6620000,
+          "sha256": "10c9a92dccef88bfd7d0929dc82b4f8f236443c7ffb3c9463a26decc5a9ba34a",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-22-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 10980000,
+          "sha256": "12e81a8516dfbfd40075f2ba54180b229c1ea911029c6de8146e8a816d43d72b",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-22-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-22.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 644000
+      }
+    },
+    {
+      "id": "sample-loop-23",
+      "title": "Ambient Loop 23",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Minimal",
+      "tags": [
+        "4k",
+        "neon"
+      ],
+      "durationSeconds": 6,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-04",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-23.svg",
+        "sha256": "6d69eed513c29c6676a7b9e388b35d63e4f5c7d7c446e9de2551ea3580bc5b81"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 6730000,
+          "sha256": "a2c7e601962b9137fc277455c5118b1d686c5c842f3848b9d9ec05d249d5abb9",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-23-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 11120000,
+          "sha256": "ce0f62dbd224ff1cd0478b3a26c62d63642adba74b851c30bbe211dfb1c4e3f8",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-23-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-23.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 656000
+      }
+    },
+    {
+      "id": "sample-loop-24",
+      "title": "Ambient Loop 24",
+      "author": "SubhamPro11",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Sci-Fi",
+      "tags": [
+        "calm",
+        "rain"
+      ],
+      "durationSeconds": 7,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-05",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-24.svg",
+        "sha256": "05db4e453ebeb9c6588f32c14b98fb44e6a645cfdb4ff97181147b7d44588e21"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 6840000,
+          "sha256": "51e68d0fbde15870d0f1e56dcd1766dff0101c3c005f56a8046a56a6e3b02768",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-24-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 11260000,
+          "sha256": "72b3479d482e33f951a0b153a210b09fd6de8b40cd0215890cb1e6a472634c2c",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-24-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-24.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 668000
+      }
+    },
+    {
+      "id": "sample-loop-25",
+      "title": "Ambient Loop 25",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Architecture",
+      "tags": [
+        "minimal",
+        "geometric"
+      ],
+      "durationSeconds": 8,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-06",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-25.svg",
+        "sha256": "d189db3bdde8d25d006c43b668fe0f4ea9b5efcadcdfb40d227db1df4b51be7a"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 6950000,
+          "sha256": "53101a0b1bfe2c7412d6e988b53cc5f581be41a10d4ee343398fb496df658d0b",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-25-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 11400000,
+          "sha256": "5d14245f3bd23f3c256a4b5b336d47d1bd4a811b65f6d8e16bacd642f7b7413f",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-25-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-25.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 680000
+      }
+    },
+    {
+      "id": "sample-loop-26",
+      "title": "Ambient Loop 26",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Abstract",
+      "tags": [
+        "neon",
+        "grain"
+      ],
+      "durationSeconds": 9,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-07",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-26.svg",
+        "sha256": "e0988ab3f56f3016b93b7ad6e711265476f495052f31f3e82c9d770abad8ab42"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 7060000,
+          "sha256": "a54a781a686ed471d8d6a2c463202278f9cf296abd83fc7ef8aaa1c49c01798d",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-26-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 11540000,
+          "sha256": "e412991b90877595544851ff7c0ecb982852f032b9ebeb0b873f27ae7c915b90",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-26-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-26.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 692000
+      }
+    },
+    {
+      "id": "sample-loop-27",
+      "title": "Ambient Loop 27",
+      "author": "SubhamPro11",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Nature",
+      "tags": [
+        "rain",
+        "loop"
+      ],
+      "durationSeconds": 10,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-08",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-27.svg",
+        "sha256": "95eb10e11299d6f0f00ae911281a78de6be24058f43f2317b03af05ab2b141a3"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 7170000,
+          "sha256": "eca8411a2c514f346d562026705cca3b278e44fa241f962b4269447310adff86",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-27-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 11680000,
+          "sha256": "14f7765080d353d892c31cc1e83ccd4829944cc78d8c10b3b5654679c5d57ffc",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-27-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-27.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 704000
+      }
+    },
+    {
+      "id": "sample-loop-28",
+      "title": "Ambient Loop 28",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Minimal",
+      "tags": [
+        "geometric",
+        "dark"
+      ],
+      "durationSeconds": 4,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-09",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-28.svg",
+        "sha256": "aac37b6e7622690bc19553b24499a593c5b0576be4dc88c85c6b1c3de0e1c95a"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 7280000,
+          "sha256": "f17f2aeeba708fcfa9cde71f2618efc3e416143353c11edd634eeaa624f64207",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-28-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 11820000,
+          "sha256": "fc3591b710499536df9e16b36c77f3988beeca6ce2ff4caa65b1c5256800a895",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-28-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-28.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 716000
+      }
+    },
+    {
+      "id": "sample-loop-29",
+      "title": "Ambient Loop 29",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Sci-Fi",
+      "tags": [
+        "grain",
+        "warm"
+      ],
+      "durationSeconds": 5,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-10",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-29.svg",
+        "sha256": "0ce5f9f8d67921785d6226287d8bd2afac58891e70f7b0c3532b744a0b2ceeef"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 7390000,
+          "sha256": "80da94672ed0f6d0ba433c63c4eed2f1e521fd97ac47402ffe6ade66a92a4255",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-29-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 11960000,
+          "sha256": "1942a17e37187759f2402a5ab49a13dc49bc2720fa3a370d05057a3ca9e381a8",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-29-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-29.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 728000
+      }
+    },
+    {
+      "id": "sample-loop-30",
+      "title": "Ambient Loop 30",
+      "author": "SubhamPro11",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Architecture",
+      "tags": [
+        "loop",
+        "4k"
+      ],
+      "durationSeconds": 6,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-11",
+      "status": "coming_soon",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-30.svg",
+        "sha256": "49198249877cf8616c107a9ad8a7be20a0c2ba060c31beb96dd786667766ffdd"
+      },
+      "variants": [],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-30.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 740000
+      },
+      "comingSoonNote": "Final color grading and loop seam pass in progress."
+    },
+    {
+      "id": "sample-loop-31",
+      "title": "Ambient Loop 31",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Abstract",
+      "tags": [
+        "dark",
+        "calm"
+      ],
+      "durationSeconds": 7,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-12",
+      "status": "coming_soon",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-31.svg",
+        "sha256": "d1be54aa22529561b714c9252ec09f4fdab978c9c5e6ae9525892d3ed1c5b8dc"
+      },
+      "variants": [],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-31.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 752000
+      },
+      "comingSoonNote": "Final color grading and loop seam pass in progress."
+    },
+    {
+      "id": "sample-loop-32",
+      "title": "Ambient Loop 32",
+      "author": "Community",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "category": "Nature",
+      "tags": [
+        "warm",
+        "minimal"
+      ],
+      "durationSeconds": 8,
+      "fps": 24,
+      "aspect": "16:9",
+      "added": "2026-10-13",
+      "status": "available",
+      "featured": false,
+      "thumbnail": {
+        "url": "/dev/posters/sample-loop-32.svg",
+        "sha256": "7e382a09ec2df4e155cb1c1fcbde9cf4fe437e424094269a4432229259d6dc24"
+      },
+      "variants": [
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "mp4",
+          "sizeBytes": 7720000,
+          "sha256": "f723044badb7f5b75d1af19fb427396d58f56dc357503bbb2137a1fb32c05a15",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-32-1080p.mp4"
+        },
+        {
+          "label": "1080p",
+          "width": 1920,
+          "height": 1080,
+          "format": "gif",
+          "sizeBytes": 12380000,
+          "sha256": "5289d3d1664401b427f5956689cfb38b037fd5e2b2d0af126f9c1ac01b910a9c",
+          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-32-1080p.gif"
+        }
+      ],
+      "preview": {
+        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-32.mp4",
+        "width": 480,
+        "height": 270,
+        "sizeBytes": 764000
+      },
+      "comingSoonNote": "Final color grading and loop seam pass in progress.",
+      "availableFrom": "2027-01-15"
+    }
+  ]
+}

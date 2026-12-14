@@ -179,6 +179,65 @@
     </div>
   </footer>
 
+  <div id="detail-backdrop" class="detail-backdrop hidden" aria-hidden="true">
+    <div id="detail-dialog" class="detail-dialog" role="dialog" aria-modal="true" aria-labelledby="detail-title" tabindex="-1">
+      <div class="detail-header">
+        <div class="detail-nav-group">
+          <button type="button" id="detail-prev-btn" class="btn-secondary detail-nav-btn" aria-label="Previous wallpaper">&larr; Prev</button>
+          <button type="button" id="detail-next-btn" class="btn-secondary detail-nav-btn" aria-label="Next wallpaper">Next &rarr;</button>
+        </div>
+        <button type="button" id="detail-close-btn" class="btn-secondary detail-close-btn" aria-label="Close details">&times; Close</button>
+      </div>
+
+      <div class="detail-body">
+        <div class="detail-media-wrap">
+          <img id="detail-poster" class="detail-poster hidden" alt="" />
+          <video id="detail-video" class="detail-video hidden" muted playsinline loop preload="metadata"></video>
+          <div id="detail-placeholder" class="card-placeholder hidden"></div>
+          <button type="button" id="detail-play-btn" class="card-preview-btn hidden" aria-label="Play or pause preview">Pause</button>
+        </div>
+
+        <div class="detail-info">
+          <div id="detail-badges" class="detail-badges"></div>
+          <h2 id="detail-title" class="detail-title"></h2>
+          <p id="detail-meta-line" class="detail-meta-line"></p>
+          <p id="detail-coming-note" class="notice-banner hidden"></p>
+          <div id="detail-tags" class="detail-tags"></div>
+
+          <div class="detail-actions-row">
+            <button type="button" id="detail-fav-btn" class="btn-secondary" aria-pressed="false">&#9825; Favorite</button>
+            <button type="button" id="detail-copy-btn" class="btn-secondary">Copy link</button>
+            <button type="button" id="detail-share-btn" class="btn-secondary hidden">Share</button>
+            <a id="detail-report-link" class="btn-secondary" target="_blank" rel="noopener noreferrer">Report this item</a>
+          </div>
+
+          <div class="detail-downloads">
+            <h3 class="detail-subheading">Download</h3>
+            <div id="detail-variants" class="detail-variants"></div>
+            <button type="button" id="detail-disabled-dl" class="btn-primary hidden" disabled>Download unavailable (Coming soon)</button>
+            <a id="detail-notify-link" class="btn-secondary hidden" target="_blank" rel="noopener noreferrer">Get notified via Atom feed &rarr;</a>
+
+            <details id="detail-verify-box" class="detail-verify hidden">
+              <summary class="detail-verify-summary">Verify this file (SHA-256)</summary>
+              <div id="detail-hashes" class="detail-hashes"></div>
+            </details>
+          </div>
+
+          <div class="detail-howto">
+            <span class="detail-howto-label">HOW TO USE IT</span>
+            <p class="detail-howto-text">
+              Download &rarr; open LockscreenGif &rarr; Lockscreen tab &rarr; choose the file.
+            </p>
+            <div class="detail-howto-links">
+              <a id="detail-app-link" href="/#hero-win-card" class="btn-primary">Get LockscreenGif (Windows)</a>
+              <a href="/#linux-alpha" class="btn-secondary">Linux Alpha note</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script type="module" src="/gallery/gallery.js"></script>
 </body>
 </html>

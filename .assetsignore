@@ -5,6 +5,11 @@ node_modules/
 .vscode/
 .idea/
 stitch/
+dev/
+docs/
+scripts/
+tests/
+test-verify.js
 *.log
 package.json
 package-lock.json

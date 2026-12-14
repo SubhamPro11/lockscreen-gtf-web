@@ -1104,3 +1104,20 @@ html.dark .theme-pill-btn.is-active {
   opacity: 0.5;
   cursor: not-allowed;
 }
+
+@media (forced-colors: active) {
+  .card,
+  .toolbar,
+  .detail-dialog,
+  .btn-primary,
+  .btn-secondary,
+  .chip-btn,
+  .badge {
+    border: 1px solid ButtonText;
+  }
+  .chip-btn[aria-pressed="true"],
+  .btn-primary {
+    forced-color-adjust: auto;
+    outline: 2px solid Highlight;
+  }
+}

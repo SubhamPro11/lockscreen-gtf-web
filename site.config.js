@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   galleryRepoName: 'lockscreengif-gallery',
   appDownloadUrl: '/#hero-win-card',
   releaseFeedUrl: 'https://github.com/SubhamPro11/lockscreengif-gallery/releases.atom',
-  contactEmail: 'PLACEHOLDER',
+  contactEmail: 'crygenesis11@gmail.com',
   hostAllowlist: [
     'SubhamPro11.github.io',
     'subhampro11.github.io',

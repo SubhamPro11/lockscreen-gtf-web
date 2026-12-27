@@ -42,4 +42,19 @@ assert(readme.includes('CommunityToolkit.Mvvm'), 'README.md missing CommunityToo
 // 4. Verify local assets
 assert(fs.existsSync('assets/overhead-desk-workstation.jpg'), 'Missing overhead-desk-workstation.jpg asset');
 
+// 5. Verify Cloud Worker separation, site.config.js, and CSP
+const cloudOrigin = 'https://lockscreengtf.morbius.workers.dev';
+const wranglerJsonc = fs.readFileSync('wrangler.jsonc', 'utf8');
+assert(wranglerJsonc.includes('"name": "lockscreen-gtf-web"'), 'wrangler.jsonc must keep name lockscreen-gtf-web');
+
+const siteConfigText = fs.readFileSync('site.config.js', 'utf8');
+assert(siteConfigText.includes(cloudOrigin), 'site.config.js must point to the Cloud Worker origin');
+assert(!siteConfigText.includes('github.io') && !siteConfigText.includes('backblazeb2.com'), 'site.config.js must not reference old hosts');
+
+const headersText = fs.readFileSync('_headers', 'utf8');
+assert(headersText.includes(`img-src 'self' data: https://lh3.googleusercontent.com https://img.shields.io ${cloudOrigin}`), '_headers img-src missing cloud origin');
+assert(headersText.includes(`media-src 'self' ${cloudOrigin}`), '_headers media-src missing cloud origin');
+assert(headersText.includes(`connect-src 'self' https://api.github.com https://esm.sh ${cloudOrigin}`), '_headers connect-src missing cloud origin');
+assert(!headersText.includes('github.io') && !headersText.includes('backblazeb2.com'), '_headers must not contain old hosts');
+
 console.log('ALL CHECKS PASSED!');

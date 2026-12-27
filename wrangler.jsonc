@@ -8,6 +8,7 @@
   "vars": {
     "B2_BUCKET_NAME": "lockscreengtf"
   },
+  "previews": {},
   "assets": {
     "directory": "."
   }

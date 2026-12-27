@@ -2,7 +2,7 @@
 
 The LockscreenGif website (`/gallery/`) reads the same `catalog.json` manifest as the desktop app, hosted at:
 
-`https://SubhamPro11.github.io/lockscreengif-gallery/catalog.json`
+`https://lockscreengtf.morbius.workers.dev/catalog.json`
 
 The desktop app ignores unknown JSON fields, so the additive fields below are safe to include without breaking older app versions.
 
@@ -61,7 +61,7 @@ Then record the `preview` object on the catalog item:
 
 ```json
 "preview": {
-  "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/<id>.mp4",
+  "url": "https://lockscreengtf.morbius.workers.dev/previews/<id>.mp4",
   "width": 480,
   "height": 270,
   "sizeBytes": 412890

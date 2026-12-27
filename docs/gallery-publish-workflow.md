@@ -11,15 +11,10 @@ How a new wallpaper goes from your PC to both the LockscreenGif desktop app and 
    - Generate the 4-second muted preview (`docs/previews/<id>.mp4`, failing if `> 1.5 MB`).
    - Update `docs/catalog.json` with `generatedAt`, `variants[]`, `thumbnail`, and `preview`.
 
-## 2. Upload Downloadable Assets to GitHub Releases
+## 2. Upload Assets to Backblaze B2 (Cloud Worker Gateway)
 
-1. Create or update the release in `SubhamPro11/lockscreengif-gallery`.
-2. Upload the generated variant files (`.mp4`, `.gif`, etc.) so the `variants[].url` links resolve with HTTP `200`.
-
-## 3. Publish `docs/` to GitHub Pages
-
-1. Commit and push `docs/catalog.json`, `docs/posters/`, and `docs/previews/` to the gallery repo (`SubhamPro11/lockscreengif-gallery`).
-2. Wait ~1 minute for GitHub Pages to publish `https://SubhamPro11.github.io/lockscreengif-gallery/catalog.json`.
+1. Upload the generated variant files (`.mp4`, `.gif`, etc.), poster thumbnails, and preview clips to the private Backblaze B2 bucket served by `https://lockscreengtf.morbius.workers.dev`.
+2. Update `catalog.json` in the bucket so `thumbnail.url`, `preview.url`, and `variants[].url` point to `https://lockscreengtf.morbius.workers.dev/...`.
 
 ## 4. Verify Live
 

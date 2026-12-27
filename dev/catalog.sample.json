@@ -33,7 +33,7 @@
           "format": "mp4",
           "sizeBytes": 4310000,
           "sha256": "52f7eeddb2df85622eb151e92d29882bfd4807227841b7cd38f7c421505b7ec0",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-01-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-01-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -42,11 +42,11 @@
           "format": "gif",
           "sizeBytes": 8040000,
           "sha256": "6bbbc7b4366bcf7eacc95b11c162ba8e767b758de3622139442b5c067bc9c299",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-01-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-01-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-01.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-01.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 392000
@@ -81,7 +81,7 @@
           "format": "mp4",
           "sizeBytes": 4420000,
           "sha256": "235e0c51fd66c7cb9e3f10120a704d83c5c801aece467985d549c17e8e74eec2",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-02-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-02-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -90,11 +90,11 @@
           "format": "gif",
           "sizeBytes": 8180000,
           "sha256": "daf544458c944bcc15267d10ccad9101f908a6a5cb4c59e3131e31a1a70f0413",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-02-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-02-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-02.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-02.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 404000
@@ -129,7 +129,7 @@
           "format": "mp4",
           "sizeBytes": 4530000,
           "sha256": "6381c6b642bfb8319dde05e8d55d7726d1ad609bf08d7c225b716dfac74ff5f4",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-03-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-03-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -138,11 +138,11 @@
           "format": "gif",
           "sizeBytes": 8320000,
           "sha256": "db814419ed0cdf01ebab3b03d323834953c5176f7573064f5f5cea489f4f79b9",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-03-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-03-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-03.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-03.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 416000
@@ -177,7 +177,7 @@
           "format": "mp4",
           "sizeBytes": 4640000,
           "sha256": "2f293ba1c2ee94007be7c05aa638c2ed2d8d4428a278d382d8a78dda556a8559",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-04-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-04-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -186,7 +186,7 @@
           "format": "gif",
           "sizeBytes": 8460000,
           "sha256": "71fb1758e0c1acfe9fa8c70be66acb42248ddaca94dee858abbe30f16b927f27",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-04-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-04-1080p.gif"
         }
       ]
     },
@@ -219,7 +219,7 @@
           "format": "mp4",
           "sizeBytes": 4750000,
           "sha256": "32f255b19ca5417ee24312e46c903e47c1308046724b3472c8bbe2a1cbb16cf1",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-05-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-05-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -228,11 +228,11 @@
           "format": "gif",
           "sizeBytes": 8600000,
           "sha256": "a9b1915ae458021ac2c64c2d043ab5016372df1bf32049ac405c0563f88855f6",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-05-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-05-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-05.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-05.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 440000
@@ -267,7 +267,7 @@
           "format": "mp4",
           "sizeBytes": 4860000,
           "sha256": "3a4f22e18dc829fc45ba63f890a0454e04d98054a524afa17694cf6d1b413a08",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-06-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-06-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -276,11 +276,11 @@
           "format": "gif",
           "sizeBytes": 8740000,
           "sha256": "cba5cc1a0184c35903137aa163e84c6f24ce62a3e259c3e1c72e409900de29f6",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-06-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-06-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-06.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-06.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 452000
@@ -315,7 +315,7 @@
           "format": "mp4",
           "sizeBytes": 4970000,
           "sha256": "3c8e0962c046d2a34ce77409a2be730013f736d079fd8292577766bc734a69b8",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-07-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-07-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -324,11 +324,11 @@
           "format": "gif",
           "sizeBytes": 8880000,
           "sha256": "b82e97dc93998fea266dbb5f5e4d30bca0c6706b54df01bbaeaf5f1e83b76376",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-07-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-07-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-07.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-07.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 464000
@@ -363,7 +363,7 @@
           "format": "mp4",
           "sizeBytes": 5080000,
           "sha256": "be3adeb833a2ef870c818f9f3a032c23c807facf3f5383720b569322071577a6",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-08-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-08-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -372,11 +372,11 @@
           "format": "gif",
           "sizeBytes": 9020000,
           "sha256": "5a87169c60de0525a8885e4c5951b64196cf78d5b9394b7e3be860cfb53be846",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-08-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-08-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-08.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-08.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 476000
@@ -411,7 +411,7 @@
           "format": "mp4",
           "sizeBytes": 5190000,
           "sha256": "79834b82dd8f164927958a95bf1a05afb6813cb95a80d94d2fa0fd8be43cffa3",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-09-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-09-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -420,11 +420,11 @@
           "format": "gif",
           "sizeBytes": 9160000,
           "sha256": "be7942a2bb9fe6743cbb18963667932132e972280c63f2376f033ca56f2c5a72",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-09-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-09-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-09.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-09.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 488000
@@ -459,7 +459,7 @@
           "format": "mp4",
           "sizeBytes": 5300000,
           "sha256": "e645169bf948adb07c7ec8f0a7f96ab8c4e16addf8a8ef192661600f1e7d7a49",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-10-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-10-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -468,11 +468,11 @@
           "format": "gif",
           "sizeBytes": 9300000,
           "sha256": "6073b85065840f6e2f7bbea74da264ebb1dca262ab63f9e3205d150ee813be56",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-10-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-10-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-10.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-10.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 500000
@@ -507,7 +507,7 @@
           "format": "mp4",
           "sizeBytes": 5410000,
           "sha256": "6f0f609079d3c28bcbf823f2e8a77c98b31a942fba9b04b345e16875352b7a4b",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-11-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-11-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -516,11 +516,11 @@
           "format": "gif",
           "sizeBytes": 9440000,
           "sha256": "0f6eea9d9e44111d193926ac3168a56d5abfaab33cf7135a5a42890cb356f8f8",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-11-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-11-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-11.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-11.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 512000
@@ -555,7 +555,7 @@
           "format": "mp4",
           "sizeBytes": 5520000,
           "sha256": "d202a94324f58871db129bb4fd556f31a36a4f7e288be1796c7775af25a5dc63",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-12-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-12-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -564,11 +564,11 @@
           "format": "gif",
           "sizeBytes": 9580000,
           "sha256": "b399a195189801ef80e878adffb20fe6c04ef520723be34873a9ba10bd8bfbb0",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-12-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-12-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-12.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-12.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 524000
@@ -603,7 +603,7 @@
           "format": "mp4",
           "sizeBytes": 5630000,
           "sha256": "282b6fac2bf57ba0af512af2ad0c580d6030c150616e7b3722bbcf32ecaa2a21",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-13-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-13-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -612,11 +612,11 @@
           "format": "gif",
           "sizeBytes": 9720000,
           "sha256": "7996ba9c79e578da98edc1e2e0f2853ef64a8ec4459e20a551c5d8c67e9a9090",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-13-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-13-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-13.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-13.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 536000
@@ -651,7 +651,7 @@
           "format": "mp4",
           "sizeBytes": 5740000,
           "sha256": "aabd60dced080705f5d3b5936d77e2678d39427df3e2a1734a24068c75372e93",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-14-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-14-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -660,11 +660,11 @@
           "format": "gif",
           "sizeBytes": 9860000,
           "sha256": "18b0c582a1bfaec9c03fc8d08675b98ae7ce01fad03d67b6e0ee70bdfb8f3d69",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-14-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-14-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-14.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-14.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 548000
@@ -699,7 +699,7 @@
           "format": "mp4",
           "sizeBytes": 5850000,
           "sha256": "3204c4fb05e07481c4e1060e62289063ad98e60c3a86f8ba4bcbf866547c4f07",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-15-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-15-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -708,11 +708,11 @@
           "format": "gif",
           "sizeBytes": 10000000,
           "sha256": "ba00000cbe23d42dd0013b727f4ffb895eb25b6f206d72bbb1dec54fb07cdbf2",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-15-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-15-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-15.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-15.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 560000
@@ -747,7 +747,7 @@
           "format": "mp4",
           "sizeBytes": 5960000,
           "sha256": "dbe997736f646c8f100259538233b6fa0a13105e8650e51b35fcbeb846580ba1",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-16-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-16-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -756,11 +756,11 @@
           "format": "gif",
           "sizeBytes": 10140000,
           "sha256": "893d5ce8e84aa480793181ee222cfbb818fdf8b2fb2ef010b4b907d090bd749b",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-16-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-16-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-16.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-16.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 572000
@@ -795,7 +795,7 @@
           "format": "mp4",
           "sizeBytes": 6070000,
           "sha256": "754302ecb35abce5d550c6c25a00b446803b9a0454ee5b7f34005f4a12cb5a00",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-17-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-17-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -804,11 +804,11 @@
           "format": "gif",
           "sizeBytes": 10280000,
           "sha256": "540d4c92282f3684745ef3e6dba4b6b1fe1ca3c690ad5e325d2acbc9f8206fae",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-17-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-17-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-17.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-17.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 584000
@@ -843,7 +843,7 @@
           "format": "mp4",
           "sizeBytes": 6180000,
           "sha256": "df5078520529c85e2532e79fee634f0f2170f0ab5f071c48aa18072364c7ff9e",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-18-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-18-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -852,11 +852,11 @@
           "format": "gif",
           "sizeBytes": 10420000,
           "sha256": "caa68261cca0d555529a791d8e74d508b2a800f0ee58d286e2580045697f56d1",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-18-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-18-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-18.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-18.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 596000
@@ -891,7 +891,7 @@
           "format": "mp4",
           "sizeBytes": 6290000,
           "sha256": "cc49ae7d085c7f950d19c25cdaabb048b209e0261f9a0615c74121014e9cdde1",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-19-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-19-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -900,11 +900,11 @@
           "format": "gif",
           "sizeBytes": 10560000,
           "sha256": "27baa411c425f033341394d4cd723a60ceda87136cb1ee549da1622d8490e731",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-19-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-19-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-19.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-19.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 608000
@@ -939,7 +939,7 @@
           "format": "mp4",
           "sizeBytes": 6400000,
           "sha256": "ae9e788ca36d71de01e39176776c0d50ddf7c147df5384d5f36b16f51d4794d6",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-20-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-20-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -948,11 +948,11 @@
           "format": "gif",
           "sizeBytes": 10700000,
           "sha256": "3e394980c794416c059ed4171688c689bb012e83315ce6e74eb1be5ce74ef479",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-20-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-20-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-20.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-20.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 620000
@@ -987,7 +987,7 @@
           "format": "mp4",
           "sizeBytes": 6510000,
           "sha256": "150c28f879f04225d2a7440a1c269e039015204183d1bb89d6bac6e45f08c83a",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-21-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-21-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -996,11 +996,11 @@
           "format": "gif",
           "sizeBytes": 10840000,
           "sha256": "1544d829d0ad88f6e26d8ca93b17e64e00c7ba108de730df0e34dd05971b6dfd",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-21-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-21-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-21.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-21.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 632000
@@ -1035,7 +1035,7 @@
           "format": "mp4",
           "sizeBytes": 6620000,
           "sha256": "10c9a92dccef88bfd7d0929dc82b4f8f236443c7ffb3c9463a26decc5a9ba34a",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-22-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-22-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -1044,11 +1044,11 @@
           "format": "gif",
           "sizeBytes": 10980000,
           "sha256": "12e81a8516dfbfd40075f2ba54180b229c1ea911029c6de8146e8a816d43d72b",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-22-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-22-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-22.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-22.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 644000
@@ -1083,7 +1083,7 @@
           "format": "mp4",
           "sizeBytes": 6730000,
           "sha256": "a2c7e601962b9137fc277455c5118b1d686c5c842f3848b9d9ec05d249d5abb9",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-23-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-23-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -1092,11 +1092,11 @@
           "format": "gif",
           "sizeBytes": 11120000,
           "sha256": "ce0f62dbd224ff1cd0478b3a26c62d63642adba74b851c30bbe211dfb1c4e3f8",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-23-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-23-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-23.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-23.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 656000
@@ -1131,7 +1131,7 @@
           "format": "mp4",
           "sizeBytes": 6840000,
           "sha256": "51e68d0fbde15870d0f1e56dcd1766dff0101c3c005f56a8046a56a6e3b02768",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-24-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-24-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -1140,11 +1140,11 @@
           "format": "gif",
           "sizeBytes": 11260000,
           "sha256": "72b3479d482e33f951a0b153a210b09fd6de8b40cd0215890cb1e6a472634c2c",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-24-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-24-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-24.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-24.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 668000
@@ -1179,7 +1179,7 @@
           "format": "mp4",
           "sizeBytes": 6950000,
           "sha256": "53101a0b1bfe2c7412d6e988b53cc5f581be41a10d4ee343398fb496df658d0b",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-25-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-25-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -1188,11 +1188,11 @@
           "format": "gif",
           "sizeBytes": 11400000,
           "sha256": "5d14245f3bd23f3c256a4b5b336d47d1bd4a811b65f6d8e16bacd642f7b7413f",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-25-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-25-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-25.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-25.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 680000
@@ -1227,7 +1227,7 @@
           "format": "mp4",
           "sizeBytes": 7060000,
           "sha256": "a54a781a686ed471d8d6a2c463202278f9cf296abd83fc7ef8aaa1c49c01798d",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-26-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-26-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -1236,11 +1236,11 @@
           "format": "gif",
           "sizeBytes": 11540000,
           "sha256": "e412991b90877595544851ff7c0ecb982852f032b9ebeb0b873f27ae7c915b90",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-26-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-26-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-26.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-26.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 692000
@@ -1275,7 +1275,7 @@
           "format": "mp4",
           "sizeBytes": 7170000,
           "sha256": "eca8411a2c514f346d562026705cca3b278e44fa241f962b4269447310adff86",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-27-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-27-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -1284,11 +1284,11 @@
           "format": "gif",
           "sizeBytes": 11680000,
           "sha256": "14f7765080d353d892c31cc1e83ccd4829944cc78d8c10b3b5654679c5d57ffc",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-27-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-27-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-27.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-27.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 704000
@@ -1323,7 +1323,7 @@
           "format": "mp4",
           "sizeBytes": 7280000,
           "sha256": "f17f2aeeba708fcfa9cde71f2618efc3e416143353c11edd634eeaa624f64207",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-28-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-28-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -1332,11 +1332,11 @@
           "format": "gif",
           "sizeBytes": 11820000,
           "sha256": "fc3591b710499536df9e16b36c77f3988beeca6ce2ff4caa65b1c5256800a895",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-28-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-28-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-28.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-28.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 716000
@@ -1371,7 +1371,7 @@
           "format": "mp4",
           "sizeBytes": 7390000,
           "sha256": "80da94672ed0f6d0ba433c63c4eed2f1e521fd97ac47402ffe6ade66a92a4255",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-29-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-29-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -1380,11 +1380,11 @@
           "format": "gif",
           "sizeBytes": 11960000,
           "sha256": "1942a17e37187759f2402a5ab49a13dc49bc2720fa3a370d05057a3ca9e381a8",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-29-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-29-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-29.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-29.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 728000
@@ -1413,7 +1413,7 @@
       },
       "variants": [],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-30.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-30.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 740000
@@ -1443,7 +1443,7 @@
       },
       "variants": [],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-31.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-31.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 752000
@@ -1479,7 +1479,7 @@
           "format": "mp4",
           "sizeBytes": 7720000,
           "sha256": "f723044badb7f5b75d1af19fb427396d58f56dc357503bbb2137a1fb32c05a15",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-32-1080p.mp4"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-32-1080p.mp4"
         },
         {
           "label": "1080p",
@@ -1488,11 +1488,11 @@
           "format": "gif",
           "sizeBytes": 12380000,
           "sha256": "5289d3d1664401b427f5956689cfb38b037fd5e2b2d0af126f9c1ac01b910a9c",
-          "url": "https://github.com/SubhamPro11/lockscreengif-gallery/releases/download/v1/sample-loop-32-1080p.gif"
+          "url": "https://lockscreengtf.morbius.workers.dev/files/sample-loop-32-1080p.gif"
         }
       ],
       "preview": {
-        "url": "https://SubhamPro11.github.io/lockscreengif-gallery/previews/sample-loop-32.mp4",
+        "url": "https://lockscreengtf.morbius.workers.dev/previews/sample-loop-32.mp4",
         "width": 480,
         "height": 270,
         "sizeBytes": 764000

@@ -74,5 +74,27 @@ const assetsIgnore = fs.readFileSync('.assetsignore', 'utf8');
 
 const siteConfig = fs.readFileSync('site.config.js', 'utf8');
 assert(!/contactEmail\s*:\s*['"]PLACEHOLDER['"]/.test(siteConfig), 'site.config.js contactEmail is still PLACEHOLDER — set a real email before deploying');
+assert(siteConfig.includes('https://lockscreengtf.morbius.workers.dev/catalog.json'), 'site.config.js catalogUrl must point to https://lockscreengtf.morbius.workers.dev/catalog.json');
+assert(siteConfig.includes("'lockscreengtf.morbius.workers.dev'"), 'site.config.js hostAllowlist must include lockscreengtf.morbius.workers.dev');
+assert(!/github\.io/i.test(siteConfig), 'site.config.js must not reference github.io');
+
+const wranglerCfg = fs.readFileSync('wrangler.jsonc', 'utf8');
+assert(wranglerCfg.includes('"name": "lockscreen-gtf-web"'), 'wrangler.jsonc name must remain lockscreen-gtf-web');
+
+const headersTxt = fs.readFileSync('_headers', 'utf8');
+const galleryCspMatch = headersTxt.match(/\/gallery\/\*[\s\S]*?Content-Security-Policy:\s*([^\r\n]+)/);
+assert(galleryCspMatch, '_headers missing /gallery/* Content-Security-Policy');
+const galleryCsp = galleryCspMatch[1];
+assert(galleryCsp.includes("script-src 'self'"), '/gallery/* CSP script-src must be self only');
+assert(!galleryCsp.includes('unsafe-inline'), '/gallery/* CSP must not include unsafe-inline');
+assert(galleryCsp.includes("img-src 'self' data: https://lockscreengtf.morbius.workers.dev;"), '/gallery/* CSP img-src must allow only self, data:, and cloud origin');
+assert(galleryCsp.includes("media-src 'self' https://lockscreengtf.morbius.workers.dev;"), '/gallery/* CSP media-src must allow only self and cloud origin');
+assert(galleryCsp.includes("connect-src 'self' https://lockscreengtf.morbius.workers.dev;"), '/gallery/* CSP connect-src must allow only self and cloud origin');
+assert(!/github\.io/i.test(headersTxt), '_headers must not reference github.io');
+
+['dev/catalog.sample.json', 'docs/gallery-catalog-additions.md', 'docs/gallery-publish-workflow.md', 'gallery/gallery.js', 'gallery/index.html'].forEach(f => {
+  assert(!/github\.io/i.test(fs.readFileSync(f, 'utf8')), `${f} must not reference github.io`);
+});
+assert(fs.existsSync('docs/cloud-endpoints.md'), 'Missing docs/cloud-endpoints.md');
 
 console.log('ALL CHECKS PASSED!');

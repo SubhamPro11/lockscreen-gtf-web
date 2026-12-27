@@ -21,7 +21,7 @@
   Cache-Control: public, max-age=300
 
 /gallery/*
-  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://SubhamPro11.github.io; media-src 'self' https://SubhamPro11.github.io; connect-src 'self' https://SubhamPro11.github.io; frame-ancestors 'none'; base-uri 'self'; form-action 'self';
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https://lockscreengtf.morbius.workers.dev; media-src 'self' https://lockscreengtf.morbius.workers.dev; connect-src 'self' https://lockscreengtf.morbius.workers.dev; frame-ancestors 'none'; base-uri 'self'; form-action 'self';
   Cache-Control: public, max-age=300
 
 /fonts/*

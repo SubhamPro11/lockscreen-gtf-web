@@ -803,14 +803,14 @@ async function loadCatalog() {
     } catch (_) {}
 
     if (cached && Array.isArray(cached.items)) {
-      showNotice('Showing saved gallery (offline or catalog unreachable).');
+      showNotice('Cloud wallpaper gateway is currently unreachable — showing your saved gallery.');
       ingestCatalog(cached, isOverride);
       return;
     }
 
     showState({
-      title: 'Could not load gallery',
-      body: 'Check your connection and try again, or grab the LockscreenGif app directly.',
+      title: 'Cloud gallery unreachable',
+      body: `Could not reach the cloud wallpaper gateway (${SITE_CONFIG.cloudOrigin}). This may be a temporary network or CORS issue—try again shortly, or grab the LockscreenGif app directly.`,
       showRetry: true,
       showHome: true,
     });
